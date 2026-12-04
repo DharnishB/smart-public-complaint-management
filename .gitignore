@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Local data: the database and secret key are created on first run
+instance/
+*.db
+
+# Photos uploaded by citizens (keep the empty folder)
+uploads/*
+!uploads/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+
+.env.*
+!.env.example
+*.txt.env

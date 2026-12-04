@@ -1,0 +1,501 @@
+﻿complaint_id,complaint_text,language,category,urgency,urgency_score,area,zone,latitude,longitude,near_sensitive_place,department,status,submitted_at,resolved_at,duplicate_group,report_count,input_mode
+PG-2026-0001,Mazhai ku apram road full ah damage aayiduchu,Tanglish,Roads,Medium,53,Ukkadam,South,10.991243,76.96642,Market,Roads & Engineering,Resolved,2026-06-06 07:20,2026-06-08 06:24,,1,Photo
+PG-2026-0002,"Water pipe leaking near the hospital, water getting wasted",English,Water,Medium,54,Podanur,South,10.974494,77.000252,Hospital,Water Supply,Resolved,2026-06-07 12:00,2026-06-09 19:36,,1,Voice
+PG-2026-0003,Stray dogs attacking children near the bus stop,English,Others,High,82,Gandhipuram,Central,11.009246,76.978893,Bus Stop,General Administration,Resolved,2026-06-07 15:15,2026-06-08 13:50,,1,Photo
+PG-2026-0004,Mazhai ku apram road full ah damage aayiduchu,Tanglish,Roads,Medium,60,Town Hall,Central,11.00651,76.958253,Bus Stop,Roads & Engineering,Resolved,2026-06-08 17:05,2026-06-10 22:44,,1,Photo
+PG-2026-0005,Speed breaker paint has faded,English,Roads,Low,17,Saibaba Colony,North,11.035079,76.935346,Hospital,Roads & Engineering,Resolved,2026-06-08 17:40,2026-06-14 04:14,,1,Voice
+PG-2026-0006,No drinking water supply for 3 days,English,Water,Medium,50,Peelamedu,East,11.036353,77.014712,School,Water Supply,Resolved,2026-06-09 14:10,2026-06-12 20:23,,1,Text
+PG-2026-0007,தெருவை சுத்தம் செய்ய வேண்டும்,Tamil,Sanitation,Low,23,Vadavalli,West,11.027607,76.902229,Hospital,Health & Sanitation,Resolved,2026-06-10 11:15,2026-06-20 01:22,,1,Voice
+PG-2026-0008,Street light konjam flicker aagudhu,Tanglish,Electricity,Low,15,Gandhipuram,Central,11.018951,76.97208,None,Electricity Dept,Resolved,2026-06-10 16:40,2026-06-13 20:36,,1,Photo
+PG-2026-0009,Mazhai ku apram road full ah damage aayiduchu,Tanglish,Roads,Medium,54,Peelamedu,East,11.030723,77.016098,None,Roads & Engineering,Resolved,2026-06-12 16:45,2026-06-15 08:29,,1,Voice
+PG-2026-0010,Stray dogs roaming in large numbers,English,Others,Medium,48,Vadavalli,West,11.027831,76.903509,None,General Administration,Resolved,2026-06-12 18:50,2026-06-17 01:42,,1,Text
+PG-2026-0011,Stray dogs roaming in large numbers,English,Others,Medium,40,Singanallur,East,10.993423,77.019406,None,General Administration,Resolved,2026-06-13 20:40,2026-06-15 14:42,,1,Voice
+PG-2026-0012,Saakadai overflow aagi veedu kulla thanni varudhu,Tanglish,Sanitation,High,79,Ramanathapuram,East,11.009666,77.003413,None,Health & Sanitation,Resolved,2026-06-14 12:10,2026-06-15 11:45,,1,Voice
+PG-2026-0013,Loud music at night from a nearby hall,English,Others,Low,15,Town Hall,Central,11.001834,76.962034,School,General Administration,Resolved,2026-06-14 15:40,2026-06-18 12:00,,1,Voice
+PG-2026-0014,"Road damaged after rain, many small potholes",English,Roads,Medium,63,Singanallur,East,11.007063,77.019249,Market,Roads & Engineering,Resolved,2026-06-14 20:50,2026-06-17 18:35,,1,Text
+PG-2026-0015,Footpath tiles are slightly broken,English,Roads,Low,17,Vadavalli,West,11.036152,76.896957,None,Roads & Engineering,Resolved,2026-06-15 14:15,2026-06-22 18:58,,1,Text
+PG-2026-0016,Power cut for the last 6 hours in our street,English,Electricity,Medium,49,Ukkadam,South,10.993202,76.967505,School,Electricity Dept,Resolved,2026-06-16 08:10,2026-06-17 21:22,,1,Text
+PG-2026-0017,"EB pole la spark varudhu, yaaravadhu touch panna problem aagum",Tanglish,Electricity,High,83,Vadavalli,West,11.018124,76.892268,Bus Stop,Electricity Dept,In Progress,2026-06-16 15:20,,,1,Voice
+PG-2026-0018,"Garbage not collected for 3 days, bad smell",English,Sanitation,Medium,42,Podanur,South,10.967829,77.000081,None,Health & Sanitation,Resolved,2026-06-16 17:50,2026-06-21 16:42,,1,Text
+PG-2026-0019,Stray dogs roaming in large numbers,English,Others,Medium,59,Gandhipuram,Central,11.027496,76.973328,None,General Administration,Resolved,2026-06-16 22:30,2026-06-21 18:09,,1,Text
+PG-2026-0020,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,47,Saravanampatti,North,11.070431,76.991456,None,General Administration,Resolved,2026-06-17 11:40,2026-06-19 18:51,,1,Text
+PG-2026-0021,Water pressure is low in the morning,English,Water,Low,21,Ukkadam,South,10.982421,76.968053,Bus Stop,Water Supply,Resolved,2026-06-17 17:50,2026-06-25 22:51,,1,Voice
+PG-2026-0022,"Water pipe leaking near the hospital, water getting wasted",English,Water,Medium,65,Sundarapuram,South,10.968359,76.987573,Hospital,Water Supply,In Progress,2026-06-20 16:15,,,1,Text
+PG-2026-0023,"Street light not working for one week, area is dark at night",English,Electricity,Medium,60,Ukkadam,South,10.996418,76.966835,Bus Stop,Electricity Dept,Resolved,2026-06-21 16:05,2026-06-26 04:09,,1,Text
+PG-2026-0024,Electric pole leaning and sparking near the bus stop,English,Electricity,High,83,Ukkadam,South,10.98818,76.960774,Bus Stop,Electricity Dept,Resolved,2026-06-21 16:05,2026-06-22 10:42,,1,Text
+PG-2026-0025,குடிநீர் குழாய் உடைந்து தண்ணீர் வீணாகிறது,Tamil,Water,Medium,65,Saravanampatti,North,11.064761,77.01211,Hospital,Water Supply,Resolved,2026-06-24 19:45,2026-06-27 09:43,,1,Voice
+PG-2026-0026,Speed breaker paint has faded,English,Roads,Low,19,Ganapathy,North,11.035237,76.971196,None,Roads & Engineering,Under Review,2026-06-24 19:50,,,1,Text
+PG-2026-0027,Power cut for the last 6 hours in our street,English,Electricity,Medium,54,Podanur,South,10.969656,76.983771,None,Electricity Dept,Resolved,2026-06-25 11:45,2026-06-27 16:59,,1,Text
+PG-2026-0028,Water pressure is low in the morning,English,Water,Low,31,Race Course,Central,11.008254,76.969631,Market,Water Supply,Resolved,2026-06-25 20:40,2026-06-30 05:11,,1,Text
+PG-2026-0029,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,54,Peelamedu,East,11.018572,77.034309,None,General Administration,Resolved,2026-06-25 22:00,2026-06-27 11:39,,1,Text
+PG-2026-0030,"Garbage not collected for 3 days, bad smell",English,Sanitation,Medium,62,Vadavalli,West,11.022768,76.912534,Market,Health & Sanitation,Resolved,2026-06-26 07:30,2026-06-29 07:33,,1,Photo
+PG-2026-0031,"சாலையில் பெரிய பள்ளம் உள்ளது, இன்று இரண்டு பைக் விபத்து நடந்தது",Tamil,Roads,High,85,Ukkadam,South,10.999025,76.974702,None,Roads & Engineering,Resolved,2026-06-26 14:30,2026-06-27 16:46,,1,Voice
+PG-2026-0032,Stray dogs roaming in large numbers,English,Others,Medium,62,Ukkadam,South,10.996815,76.948728,None,General Administration,Resolved,2026-06-26 21:10,2026-06-27 23:33,,1,Photo
+PG-2026-0033,Posters pasted on public wall,English,Others,Low,23,Singanallur,East,11.011223,77.022469,School,General Administration,Resolved,2026-06-27 20:20,2026-07-06 21:46,,1,Voice
+PG-2026-0034,"Mosquito problem increasing, fogging needed",English,Others,Medium,62,Peelamedu,East,11.01796,77.01159,None,General Administration,Resolved,2026-06-27 21:15,2026-07-02 12:20,,1,Voice
+PG-2026-0035,பூங்காவில் இருக்கை உடைந்துள்ளது,Tamil,Others,Low,25,Ramanathapuram,East,11.008453,76.992076,None,General Administration,Resolved,2026-06-29 20:10,2026-07-02 13:40,,1,Voice
+PG-2026-0036,Park la bench udanjirukku,Tanglish,Others,Low,25,Saibaba Colony,North,11.016998,76.929271,Market,General Administration,Resolved,2026-06-29 21:50,2026-07-06 02:24,,1,Voice
+PG-2026-0037,No drinking water supply for 3 days,English,Water,Medium,41,Saravanampatti,North,11.091355,77.011745,None,Water Supply,Resolved,2026-06-30 21:00,2026-07-02 12:21,,1,Voice
+PG-2026-0038,Footpath tiles are slightly broken,English,Roads,Low,26,Ukkadam,South,10.984038,76.959014,None,Roads & Engineering,Resolved,2026-07-01 08:00,2026-07-10 15:09,,1,Photo
+PG-2026-0039,பூங்காவில் இருக்கை உடைந்துள்ளது,Tamil,Others,Low,34,Gandhipuram,Central,11.018247,76.967288,Hospital,General Administration,Resolved,2026-07-01 18:50,2026-07-05 01:57,,1,Text
+PG-2026-0040,Kaalai la thanni pressure kammiya irukku,Tanglish,Water,Low,19,Town Hall,Central,10.984798,76.958638,None,Water Supply,Resolved,2026-07-02 15:40,2026-07-07 02:48,,1,Text
+PG-2026-0041,நடைபாதை ஓடுகள் சற்று உடைந்துள்ளன,Tamil,Roads,Low,11,Sundarapuram,South,10.948235,76.978205,None,Roads & Engineering,Resolved,2026-07-04 09:05,2026-07-07 19:46,,1,Text
+PG-2026-0042,"Garbage not collected for 3 days, bad smell",English,Sanitation,Medium,63,Singanallur,East,11.010474,77.039829,School,Health & Sanitation,Resolved,2026-07-04 13:40,2026-07-08 15:08,,1,Photo
+PG-2026-0043,"Road damaged after rain, many small potholes",English,Roads,Medium,55,Singanallur,East,11.009576,77.024044,None,Roads & Engineering,Resolved,2026-07-05 13:05,2026-07-08 17:15,,1,Text
+PG-2026-0044,Footpath tiles are slightly broken,English,Roads,Low,22,Gandhipuram,Central,11.018352,76.977083,Bus Stop,Roads & Engineering,Resolved,2026-07-05 20:50,2026-07-12 13:53,,1,Text
+PG-2026-0045,Street light konjam flicker aagudhu,Tanglish,Electricity,Low,30,Saibaba Colony,North,11.017875,76.927037,School,Electricity Dept,Resolved,2026-07-05 21:05,2026-07-12 16:31,,1,Text
+PG-2026-0046,தெரு விளக்கு சில நேரம் மின்னுகிறது,Tamil,Electricity,Low,11,Ganapathy,North,11.029217,76.974642,None,Electricity Dept,Resolved,2026-07-06 19:45,2026-07-13 20:26,,1,Text
+PG-2026-0047,Stray dogs attacking children near the bus stop,English,Others,High,81,RS Puram,West,10.996416,76.954695,Bus Stop,General Administration,Resolved,2026-07-06 22:09,2026-07-07 06:54,DG-10,5,Text
+PG-2026-0048,"Big tree branch hanging over the road near the bus stop, may fall anytime",English,Others,High,81,RS Puram,West,10.995782,76.95437,Bus Stop,General Administration,Resolved,2026-07-06 23:08,2026-07-07 06:54,DG-10,5,Voice
+PG-2026-0049,"Big tree branch hanging over the road near the bus stop, may fall anytime",English,Others,High,89,RS Puram,West,10.995976,76.954045,Bus Stop,General Administration,Resolved,2026-07-06 23:37,2026-07-07 06:54,DG-10,5,Text
+PG-2026-0050,Theru naai pasangala kadikka varudhu,Tanglish,Others,High,82,RS Puram,West,10.996075,76.954784,Bus Stop,General Administration,Resolved,2026-07-07 06:54,2026-07-07 07:54,DG-10,5,Text
+PG-2026-0051,No drinking water supply for 3 days,English,Water,Medium,61,Saibaba Colony,North,11.032501,76.937359,None,Water Supply,Resolved,2026-07-07 07:10,2026-07-09 23:11,,1,Text
+PG-2026-0052,Stray dogs attacking children near the bus stop,English,Others,High,85,RS Puram,West,10.996451,76.954646,Bus Stop,General Administration,Resolved,2026-07-07 11:44,2026-07-07 12:44,DG-10,5,Photo
+PG-2026-0053,Park la bench udanjirukku,Tanglish,Others,Low,14,Podanur,South,10.963623,77.002137,School,General Administration,Resolved,2026-07-07 12:10,2026-07-15 12:02,,1,Text
+PG-2026-0054,"Road damaged after rain, many small potholes",English,Roads,Medium,60,Singanallur,East,10.987262,77.039485,Hospital,Roads & Engineering,Resolved,2026-07-07 17:20,2026-07-09 22:03,,1,Photo
+PG-2026-0055,Power cut for the last 6 hours in our street,English,Electricity,Medium,42,Kuniyamuthur,South,10.965969,76.957086,None,Electricity Dept,Resolved,2026-07-07 21:20,2026-07-11 22:08,,1,Text
+PG-2026-0056,Street needs sweeping,English,Sanitation,Low,21,Saibaba Colony,North,11.013859,76.950951,School,Health & Sanitation,Resolved,2026-07-08 07:05,2026-07-11 08:54,,1,Text
+PG-2026-0057,Street konjam sweep pannanum,Tanglish,Sanitation,Low,11,Ganapathy,North,11.04057,76.985009,None,Health & Sanitation,Resolved,2026-07-09 15:20,2026-07-14 22:46,,1,Voice
+PG-2026-0058,"Big tree branch hanging over the road near the market, may fall anytime",English,Others,High,92,Singanallur,East,10.987579,77.037067,Market,General Administration,Resolved,2026-07-09 17:15,2026-07-10 00:44,,1,Photo
+PG-2026-0059,Public tap is dripping,English,Water,Low,27,Singanallur,East,10.996139,77.03463,None,Water Supply,Resolved,2026-07-10 08:15,2026-07-16 05:06,,1,Text
+PG-2026-0060,Morning la irundhu current illa,Tanglish,Electricity,Medium,56,Podanur,South,10.962552,76.992024,None,Electricity Dept,Resolved,2026-07-11 08:45,2026-07-14 19:11,,1,Voice
+PG-2026-0061,நடைபாதை ஓடுகள் சற்று உடைந்துள்ளன,Tamil,Roads,Low,24,Race Course,Central,10.995653,76.987089,Market,Roads & Engineering,In Progress,2026-07-11 11:40,,,1,Voice
+PG-2026-0062,தெரு விளக்கு சில நேரம் மின்னுகிறது,Tamil,Electricity,Low,14,RS Puram,West,10.996506,76.944099,Bus Stop,Electricity Dept,Resolved,2026-07-12 13:15,2026-07-19 14:33,,1,Photo
+PG-2026-0063,"Large pothole on the road, difficult for vehicles",English,Roads,Medium,46,Podanur,South,10.967214,76.996937,None,Roads & Engineering,Resolved,2026-07-12 16:10,2026-07-14 14:30,,1,Text
+PG-2026-0064,Park bench broken,English,Others,Low,16,Gandhipuram,Central,11.026313,76.970215,Hospital,General Administration,Resolved,2026-07-12 20:20,2026-07-15 00:56,,1,Voice
+PG-2026-0065,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,53,Singanallur,East,11.010622,77.018664,None,General Administration,Resolved,2026-07-13 10:15,2026-07-15 06:09,,1,Text
+PG-2026-0066,Footpath tiles are slightly broken,English,Roads,Low,33,Sundarapuram,South,10.943198,76.97593,School,Roads & Engineering,Resolved,2026-07-14 12:45,2026-07-19 04:50,,1,Text
+PG-2026-0067,Street konjam sweep pannanum,Tanglish,Sanitation,Low,21,Singanallur,East,10.996307,77.017953,School,Health & Sanitation,Resolved,2026-07-15 16:50,2026-07-22 19:49,,1,Voice
+PG-2026-0068,Kaalai la thanni pressure kammiya irukku,Tanglish,Water,Low,15,Sundarapuram,South,10.943337,76.965179,None,Water Supply,Resolved,2026-07-15 20:20,2026-07-20 07:25,,1,Voice
+PG-2026-0069,காலையில் தண்ணீர் அழுத்தம் குறைவாக உள்ளது,Tamil,Water,Low,17,Town Hall,Central,10.999283,76.972329,None,Water Supply,Resolved,2026-07-16 06:50,2026-07-19 04:41,,1,Voice
+PG-2026-0070,"Big tree branch hanging over the road near the hospital, may fall anytime",English,Others,High,85,Kuniyamuthur,South,10.975189,76.944921,Hospital,General Administration,Resolved,2026-07-17 15:10,2026-07-18 14:52,,1,Text
+PG-2026-0071,Morning la irundhu current illa,Tanglish,Electricity,Medium,55,Saibaba Colony,North,11.038446,76.927187,None,Electricity Dept,Assigned,2026-07-17 18:50,,,1,Voice
+PG-2026-0072,"Sewage water mixing with drinking water, people falling sick",English,Water,High,86,Saravanampatti,North,11.089863,77.006891,None,Water Supply,Resolved,2026-07-17 18:50,2026-07-18 19:29,,1,Photo
+PG-2026-0073,Stray dogs roaming in large numbers,English,Others,Medium,57,Gandhipuram,Central,11.025686,76.976689,Bus Stop,General Administration,Resolved,2026-07-18 10:10,2026-07-21 13:42,,1,Photo
+PG-2026-0074,Street light is flickering sometimes,English,Electricity,Low,23,Race Course,Central,11.013903,76.964625,None,Electricity Dept,Resolved,2026-07-18 10:40,2026-07-20 21:25,,1,Voice
+PG-2026-0075,Street light konjam flicker aagudhu,Tanglish,Electricity,Low,11,Gandhipuram,Central,11.016729,76.963926,None,Electricity Dept,Resolved,2026-07-18 13:50,2026-07-23 02:24,,1,Voice
+PG-2026-0076,காலை முதல் மின்சாரம் இல்லை,Tamil,Electricity,Medium,51,Gandhipuram,Central,11.012256,76.972287,None,Electricity Dept,Resolved,2026-07-18 22:20,2026-07-21 06:10,,1,Text
+PG-2026-0077,Street konjam sweep pannanum,Tanglish,Sanitation,Low,15,Ramanathapuram,East,11.000225,77.016383,None,Health & Sanitation,Resolved,2026-07-19 11:10,2026-07-22 15:49,,1,Photo
+PG-2026-0078,"Water pipe leaking near the market, water getting wasted",English,Water,Medium,62,Kuniyamuthur,South,10.955947,76.949119,Market,Water Supply,Resolved,2026-07-20 06:40,2026-07-23 18:48,,1,Text
+PG-2026-0079,"Sewage water mixing with drinking water, people falling sick",English,Water,High,81,Saravanampatti,North,11.080532,76.998703,None,Water Supply,Resolved,2026-07-20 07:50,2026-07-20 17:49,,1,Voice
+PG-2026-0080,குடிநீர் குழாய் உடைந்து தண்ணீர் வீணாகிறது,Tamil,Water,Medium,57,Peelamedu,East,11.04269,77.030341,Market,Water Supply,Resolved,2026-07-20 20:40,2026-07-23 02:51,,1,Text
+PG-2026-0081,"3 naala kuppai edukkala, naarudhu",Tanglish,Sanitation,Medium,57,Town Hall,Central,11.006055,76.961937,Hospital,Health & Sanitation,Resolved,2026-07-20 21:50,2026-07-25 10:01,,1,Text
+PG-2026-0082,"Live wire fallen on the road near the bus stop, very dangerous",English,Electricity,High,77,Sundarapuram,South,10.947469,76.967571,Bus Stop,Electricity Dept,Resolved,2026-07-21 19:50,2026-07-22 09:30,,1,Voice
+PG-2026-0083,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,40,Gandhipuram,Central,11.029355,76.978717,None,General Administration,Resolved,2026-07-21 21:45,2026-07-26 13:25,,1,Voice
+PG-2026-0084,"Road damaged after rain, many small potholes",English,Roads,Medium,50,Saibaba Colony,North,11.034047,76.943507,None,Roads & Engineering,Resolved,2026-07-22 19:40,2026-07-27 10:32,,1,Photo
+PG-2026-0085,"Huge pothole in the middle of the road near the bus stop, two bikes fell today",English,Roads,High,86,Ganapathy,North,11.050183,76.977531,Bus Stop,Roads & Engineering,Resolved,2026-07-23 06:50,2026-07-24 10:16,,1,Text
+PG-2026-0086,Water pressure is low in the morning,English,Water,Low,21,Saibaba Colony,North,11.012998,76.934965,None,Water Supply,Resolved,2026-07-23 12:40,2026-08-01 12:03,,1,Voice
+PG-2026-0087,Garbage bin overflowing on the street,English,Sanitation,Medium,54,Town Hall,Central,11.002917,76.949001,None,Health & Sanitation,Resolved,2026-07-23 13:20,2026-07-25 02:04,,1,Text
+PG-2026-0088,Speed breaker paint has faded,English,Roads,Low,22,Ramanathapuram,East,11.011303,77.002389,Hospital,Roads & Engineering,Resolved,2026-07-24 10:15,2026-08-02 08:17,,1,Photo
+PG-2026-0089,"Garbage not collected for 3 days, bad smell",English,Sanitation,Medium,42,Kuniyamuthur,South,10.96389,76.94344,None,Health & Sanitation,Resolved,2026-07-24 16:20,2026-07-28 10:17,,1,Text
+PG-2026-0090,Street needs sweeping,English,Sanitation,Low,26,Singanallur,East,11.000376,77.042114,None,Health & Sanitation,Resolved,2026-07-25 06:05,2026-08-03 08:48,,1,Voice
+PG-2026-0091,"Main water pipe burst near the hospital, water flooding the street",English,Water,High,86,RS Puram,West,11.003955,76.958297,Hospital,Water Supply,Resolved,2026-07-25 10:10,2026-07-25 14:53,,1,Text
+PG-2026-0092,Pipe leak aagi thanni waste aagudhu,Tanglish,Water,Medium,54,Vadavalli,West,11.030438,76.898373,Market,Water Supply,Resolved,2026-07-25 15:10,2026-07-27 09:39,,1,Voice
+PG-2026-0093,"மூன்று நாட்களாக குப்பை அள்ளப்படவில்லை, துர்நாற்றம் வீசுகிறது",Tamil,Sanitation,Medium,45,Saibaba Colony,North,11.037815,76.952489,None,Health & Sanitation,Resolved,2026-07-25 21:15,2026-07-29 13:40,,1,Text
+PG-2026-0094,Power cut for the last 6 hours in our street,English,Electricity,Medium,56,Vadavalli,West,11.018456,76.898238,None,Electricity Dept,Resolved,2026-07-25 22:45,2026-07-27 00:12,,1,Text
+PG-2026-0095,காலையில் தண்ணீர் அழுத்தம் குறைவாக உள்ளது,Tamil,Water,Low,13,Saibaba Colony,North,11.016428,76.952409,None,Water Supply,Resolved,2026-07-26 06:10,2026-08-01 14:19,,1,Text
+PG-2026-0096,"மூன்று நாட்களாக குப்பை அள்ளப்படவில்லை, துர்நாற்றம் வீசுகிறது",Tamil,Sanitation,Medium,47,Gandhipuram,Central,11.025729,76.978842,None,Health & Sanitation,Resolved,2026-07-27 18:30,2026-07-31 14:07,,1,Text
+PG-2026-0097,Mazhai ku apram road full ah damage aayiduchu,Tanglish,Roads,Medium,65,Saravanampatti,North,11.068996,76.994293,School,Roads & Engineering,Resolved,2026-07-27 20:00,2026-07-30 01:53,,1,Text
+PG-2026-0098,"Big tree branch hanging over the road near the hospital, may fall anytime",English,Others,High,81,Ramanathapuram,East,10.994644,76.999604,Hospital,General Administration,Resolved,2026-07-28 16:00,2026-07-29 00:09,,1,Text
+PG-2026-0099,Stray dogs roaming in large numbers,English,Others,Medium,45,Peelamedu,East,11.034236,77.017547,None,General Administration,Resolved,2026-07-28 17:05,2026-07-29 22:14,,1,Voice
+PG-2026-0100,"Garbage not collected for 3 days, bad smell",English,Sanitation,Medium,62,Gandhipuram,Central,11.019161,76.952659,None,Health & Sanitation,Resolved,2026-07-30 07:40,2026-08-03 21:13,,1,Voice
+PG-2026-0101,"Road damaged after rain, many small potholes",English,Roads,Medium,46,Saravanampatti,North,11.078049,76.993852,None,Roads & Engineering,Resolved,2026-07-30 21:20,2026-08-03 08:29,,1,Voice
+PG-2026-0102,Footpath tiles are slightly broken,English,Roads,Low,19,Ramanathapuram,East,10.9921,77.016706,None,Roads & Engineering,Resolved,2026-08-01 06:05,2026-08-08 14:53,,1,Text
+PG-2026-0103,"கொசுத் தொல்லை அதிகமாக உள்ளது, மருந்து அடிக்க வேண்டும்",Tamil,Others,Medium,62,Podanur,South,10.970633,76.998747,None,General Administration,Resolved,2026-08-02 08:20,2026-08-03 17:15,,1,Voice
+PG-2026-0104,Footpath tiles konjam udanjirukku,Tanglish,Roads,Low,27,Town Hall,Central,10.993438,76.954671,None,Roads & Engineering,Resolved,2026-08-02 17:50,2026-08-08 09:18,,1,Voice
+PG-2026-0105,"Large pothole on the road, difficult for vehicles",English,Roads,Medium,59,Saravanampatti,North,11.081135,77.006369,None,Roads & Engineering,Under Review,2026-08-03 14:40,,,1,Text
+PG-2026-0106,"Live wire fallen on the road near the bus stop, very dangerous",English,Electricity,High,86,Podanur,South,10.957098,76.984819,Bus Stop,Electricity Dept,Resolved,2026-08-04 08:10,2026-08-04 23:47,,1,Voice
+PG-2026-0107,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,40,Sundarapuram,South,10.953046,76.970349,None,General Administration,Resolved,2026-08-04 11:10,2026-08-08 23:52,,1,Text
+PG-2026-0108,Park la bench udanjirukku,Tanglish,Others,Low,10,Town Hall,Central,11.002683,76.960571,None,General Administration,Resolved,2026-08-04 20:45,2026-08-07 18:25,,1,Text
+PG-2026-0109,Theru naai pasangala kadikka varudhu,Tanglish,Others,High,96,Vadavalli,West,11.021434,76.889881,School,General Administration,Resolved,2026-08-05 15:45,2026-08-06 06:54,,1,Text
+PG-2026-0110,Street light konjam flicker aagudhu,Tanglish,Electricity,Low,19,Ganapathy,North,11.051597,76.988904,Bus Stop,Electricity Dept,Resolved,2026-08-06 14:20,2026-08-15 03:18,,1,Voice
+PG-2026-0111,"Current wire road la vizhundhu kidakku, romba danger",Tanglish,Electricity,High,86,Ramanathapuram,East,11.001953,76.992998,None,Electricity Dept,Resolved,2026-08-06 22:40,2026-08-07 04:56,,1,Text
+PG-2026-0112,"Mosquito problem increasing, fogging needed",English,Others,Medium,57,Race Course,Central,11.000074,76.963565,None,General Administration,Resolved,2026-08-08 21:15,2026-08-11 12:56,,1,Text
+PG-2026-0113,Electric meter box cover is broken,English,Electricity,Low,11,Ganapathy,North,11.04978,76.971545,None,Electricity Dept,Resolved,2026-08-09 21:30,2026-08-15 18:06,,1,Photo
+PG-2026-0114,நடைபாதை ஓடுகள் சற்று உடைந்துள்ளன,Tamil,Roads,Low,18,RS Puram,West,11.01799,76.942493,None,Roads & Engineering,Resolved,2026-08-10 06:50,2026-08-17 00:17,,1,Voice
+PG-2026-0115,Garbage bin overflowing on the street,English,Sanitation,Medium,49,Ganapathy,North,11.042646,76.984663,Bus Stop,Health & Sanitation,Resolved,2026-08-10 10:50,2026-08-12 19:41,,1,Voice
+PG-2026-0116,3 naala kudi thanni varala,Tanglish,Water,Medium,55,RS Puram,West,10.999865,76.940655,None,Water Supply,In Progress,2026-08-10 14:40,,,1,Text
+PG-2026-0117,"Water pipe leaking near the school, water getting wasted",English,Water,Medium,51,Ganapathy,North,11.04265,76.975255,School,Water Supply,Resolved,2026-08-10 19:40,2026-08-14 04:53,,1,Photo
+PG-2026-0118,Dry leaves piled near the park,English,Sanitation,Low,8,Ukkadam,South,10.996786,76.957441,None,Health & Sanitation,Under Review,2026-08-10 20:05,,,1,Voice
+PG-2026-0119,Kuppai thotti full ah overflow aagudhu,Tanglish,Sanitation,Medium,50,Peelamedu,East,11.039915,77.016398,None,Health & Sanitation,Resolved,2026-08-11 12:45,2026-08-14 22:00,,1,Text
+PG-2026-0120,Electric meter box cover is broken,English,Electricity,Low,13,Sundarapuram,South,10.945957,76.981795,Bus Stop,Electricity Dept,Resolved,2026-08-11 14:00,2026-08-18 20:45,,1,Photo
+PG-2026-0121,"கொசுத் தொல்லை அதிகமாக உள்ளது, மருந்து அடிக்க வேண்டும்",Tamil,Others,Medium,48,Kuniyamuthur,South,10.96433,76.943746,School,General Administration,Resolved,2026-08-11 15:20,2026-08-16 06:02,,1,Voice
+PG-2026-0122,Garbage bin overflowing on the street,English,Sanitation,Medium,57,Kuniyamuthur,South,10.967275,76.951772,School,Health & Sanitation,Resolved,2026-08-11 19:10,2026-08-15 10:36,,1,Text
+PG-2026-0123,மூன்று நாட்களாக குடிநீர் வரவில்லை,Tamil,Water,Medium,61,Podanur,South,10.969917,76.999338,None,Water Supply,Resolved,2026-08-12 08:50,2026-08-15 16:18,,1,Photo
+PG-2026-0124,Street light konjam flicker aagudhu,Tanglish,Electricity,Low,34,Ukkadam,South,10.99909,76.949663,Hospital,Electricity Dept,Resolved,2026-08-12 14:00,2026-08-16 23:32,,1,Text
+PG-2026-0125,Loud music at night from a nearby hall,English,Others,Low,20,Sundarapuram,South,10.95851,76.973645,Bus Stop,General Administration,Resolved,2026-08-12 17:50,2026-08-22 06:57,,1,Photo
+PG-2026-0126,"Water pipe leaking near the bus stop, water getting wasted",English,Water,Medium,60,Ramanathapuram,East,10.995004,77.018283,Bus Stop,Water Supply,Resolved,2026-08-12 19:40,2026-08-16 03:36,,1,Text
+PG-2026-0127,Power cut for the last 6 hours in our street,English,Electricity,Medium,59,Saravanampatti,North,11.071943,76.988162,School,Electricity Dept,Resolved,2026-08-13 06:50,2026-08-14 19:04,,1,Photo
+PG-2026-0128,"கொசுத் தொல்லை அதிகமாக உள்ளது, மருந்து அடிக்க வேண்டும்",Tamil,Others,Medium,57,Gandhipuram,Central,11.009973,76.966595,None,General Administration,Resolved,2026-08-13 11:00,2026-08-18 07:55,,1,Voice
+PG-2026-0129,"3 naala kuppai edukkala, naarudhu",Tanglish,Sanitation,Medium,40,Town Hall,Central,10.991448,76.96673,None,Health & Sanitation,Resolved,2026-08-13 17:05,2026-08-16 03:34,,1,Text
+PG-2026-0130,மழைக்குப் பிறகு சாலை முழுவதும் சேதமடைந்துள்ளது,Tamil,Roads,Medium,58,Race Course,Central,10.99028,76.979774,Hospital,Roads & Engineering,Resolved,2026-08-13 17:10,2026-08-17 12:34,,1,Voice
+PG-2026-0131,Street light is flickering sometimes,English,Electricity,Low,15,RS Puram,West,11.006318,76.960495,Bus Stop,Electricity Dept,Resolved,2026-08-13 21:40,2026-08-19 03:37,,1,Voice
+PG-2026-0132,Stray dogs attacking children near the school,English,Others,High,92,Race Course,Central,10.996675,76.973127,School,General Administration,Resolved,2026-08-14 11:10,2026-08-15 06:21,,1,Photo
+PG-2026-0133,Street needs sweeping,English,Sanitation,Low,22,Podanur,South,10.978077,76.997639,School,Health & Sanitation,Resolved,2026-08-14 17:05,2026-08-19 14:15,,1,Photo
+PG-2026-0134,Loud music at night from a nearby hall,English,Others,Low,7,Ukkadam,South,11.002422,76.963362,None,General Administration,Resolved,2026-08-15 14:20,2026-08-22 22:59,,1,Text
+PG-2026-0135,"Manhole moodi illama open ah irukku, romba danger",Tanglish,Roads,High,89,Singanallur,East,10.989259,77.025349,Bus Stop,Roads & Engineering,Resolved,2026-08-15 19:10,2026-08-16 03:46,,1,Photo
+PG-2026-0136,Street needs sweeping,English,Sanitation,Low,18,Ukkadam,South,10.996181,76.973517,None,Health & Sanitation,Resolved,2026-08-15 20:40,2026-08-18 22:44,,1,Photo
+PG-2026-0137,"Live wire fallen on the road near the school, very dangerous",English,Electricity,High,93,Town Hall,Central,11.004291,76.95482,School,Electricity Dept,Resolved,2026-08-16 14:05,2026-08-17 22:40,,1,Text
+PG-2026-0138,Stray dogs attacking children near the bus stop,English,Others,High,90,Sundarapuram,South,10.951202,76.979854,Bus Stop,General Administration,Resolved,2026-08-16 20:45,2026-08-17 15:17,,1,Text
+PG-2026-0139,Street light is flickering sometimes,English,Electricity,Low,5,Town Hall,Central,10.986855,76.951885,None,Electricity Dept,Resolved,2026-08-17 12:30,2026-08-21 07:50,,1,Text
+PG-2026-0140,Street needs sweeping,English,Sanitation,Low,21,Podanur,South,10.972056,76.984381,None,Health & Sanitation,Resolved,2026-08-18 15:10,2026-08-27 09:45,,1,Text
+PG-2026-0141,Park la bench udanjirukku,Tanglish,Others,Low,14,Saravanampatti,North,11.078292,77.001965,Hospital,General Administration,Resolved,2026-08-18 17:50,2026-08-28 03:44,,1,Photo
+PG-2026-0142,Dry leaves piled near the park,English,Sanitation,Low,8,Sundarapuram,South,10.945503,76.976043,None,Health & Sanitation,Resolved,2026-08-18 18:45,2026-08-25 07:50,,1,Text
+PG-2026-0143,தெருவை சுத்தம் செய்ய வேண்டும்,Tamil,Sanitation,Low,28,Sundarapuram,South,10.949116,76.98432,None,Health & Sanitation,Resolved,2026-08-18 20:00,2026-08-28 12:39,,1,Voice
+PG-2026-0144,காலை முதல் மின்சாரம் இல்லை,Tamil,Electricity,Medium,54,Saibaba Colony,North,11.02456,76.933703,None,Electricity Dept,In Progress,2026-08-19 06:20,,,1,Voice
+PG-2026-0145,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,51,Race Course,Central,11.008059,76.97103,Market,General Administration,Resolved,2026-08-19 12:50,2026-08-22 15:04,,1,Text
+PG-2026-0146,"Street light work aagala, night full ah iruttaa irukku",Tanglish,Electricity,Medium,60,Kuniyamuthur,South,10.970307,76.949848,None,Electricity Dept,Under Review,2026-08-21 06:05,,,1,Text
+PG-2026-0147,குடிநீர் குழாய் உடைந்து தண்ணீர் வீணாகிறது,Tamil,Water,Medium,50,Ukkadam,South,10.985359,76.953635,None,Water Supply,Resolved,2026-08-21 06:20,2026-08-24 13:58,,1,Voice
+PG-2026-0148,"சாலையில் பெரிய பள்ளம் உள்ளது, இன்று இரண்டு பைக் விபத்து நடந்தது",Tamil,Roads,High,95,RS Puram,West,11.016269,76.95226,Hospital,Roads & Engineering,Resolved,2026-08-21 07:40,2026-08-21 12:00,,1,Voice
+PG-2026-0149,Dry leaves piled near the park,English,Sanitation,Low,14,Kuniyamuthur,South,10.953589,76.94586,None,Health & Sanitation,Resolved,2026-08-21 08:30,2026-08-26 00:09,,1,Text
+PG-2026-0150,"Main water pipe burst near the bus stop, water flooding the street",English,Water,High,84,Saravanampatti,North,11.088674,77.00935,Bus Stop,Water Supply,In Progress,2026-08-21 14:10,,,1,Text
+PG-2026-0151,பூங்காவில் இருக்கை உடைந்துள்ளது,Tamil,Others,Low,6,Vadavalli,West,11.022981,76.905604,None,General Administration,Resolved,2026-08-22 10:40,2026-08-28 05:30,,1,Voice
+PG-2026-0152,Water pressure is low in the morning,English,Water,Low,13,Town Hall,Central,10.993505,76.952868,School,Water Supply,Resolved,2026-08-22 17:50,2026-08-27 01:50,,1,Text
+PG-2026-0153,"Manhole moodi illama open ah irukku, romba danger",Tanglish,Roads,High,86,Ganapathy,North,11.03491,76.986457,Bus Stop,Roads & Engineering,Resolved,2026-08-22 19:43,2026-08-23 02:21,DG-07,3,Text
+PG-2026-0154,"Road caved in near the bus stop, vehicles cannot pass",English,Roads,High,86,Ganapathy,North,11.035303,76.986972,Bus Stop,Roads & Engineering,Resolved,2026-08-22 20:28,2026-08-23 02:21,DG-07,3,Text
+PG-2026-0155,"3 naala kuppai edukkala, naarudhu",Tanglish,Sanitation,Medium,59,Kuniyamuthur,South,10.955218,76.94209,None,Health & Sanitation,Resolved,2026-08-22 21:50,2026-08-24 22:30,,1,Text
+PG-2026-0156,"Main pipe udanjiduchu, street full ah thanni",Tanglish,Water,High,86,Ukkadam,South,10.975607,76.954292,None,Water Supply,Resolved,2026-08-23 08:05,2026-08-24 07:01,,1,Text
+PG-2026-0157,Street konjam sweep pannanum,Tanglish,Sanitation,Low,12,Ukkadam,South,10.987495,76.951827,None,Health & Sanitation,Resolved,2026-08-23 10:15,2026-08-26 19:55,,1,Text
+PG-2026-0158,"Road caved in near the bus stop, vehicles cannot pass",English,Roads,High,94,Ganapathy,North,11.035083,76.986483,Bus Stop,Roads & Engineering,Resolved,2026-08-23 10:23,2026-08-23 11:23,DG-07,3,Photo
+PG-2026-0159,Footpath tiles are slightly broken,English,Roads,Low,13,Saibaba Colony,North,11.030474,76.948499,Market,Roads & Engineering,Resolved,2026-08-24 15:10,2026-08-29 08:59,,1,Text
+PG-2026-0160,Street needs sweeping,English,Sanitation,Low,22,Sundarapuram,South,10.950336,76.9771,Market,Health & Sanitation,Resolved,2026-08-25 11:45,2026-09-03 01:31,,1,Voice
+PG-2026-0161,No drinking water supply for 3 days,English,Water,Medium,60,Town Hall,Central,10.996369,76.971986,None,Water Supply,Resolved,2026-08-25 21:45,2026-08-27 20:35,,1,Text
+PG-2026-0162,மூன்று நாட்களாக குடிநீர் வரவில்லை,Tamil,Water,Medium,45,Race Course,Central,10.989624,76.964944,Bus Stop,Water Supply,Resolved,2026-08-26 11:30,2026-08-29 18:57,,1,Voice
+PG-2026-0163,Morning la irundhu current illa,Tanglish,Electricity,Medium,53,Kuniyamuthur,South,10.969446,76.961527,Hospital,Electricity Dept,Resolved,2026-08-26 16:50,2026-08-30 17:21,,1,Text
+PG-2026-0164,Public tap is dripping,English,Water,Low,30,Ganapathy,North,11.047621,76.975294,School,Water Supply,Resolved,2026-08-26 18:30,2026-09-01 13:56,,1,Text
+PG-2026-0165,Park la bench udanjirukku,Tanglish,Others,Low,13,Gandhipuram,Central,11.016626,76.961527,None,General Administration,Resolved,2026-08-26 21:30,2026-09-03 08:44,,1,Text
+PG-2026-0166,Open manhole on main road near the market without any cover,English,Roads,High,90,Vadavalli,West,11.031295,76.908035,Market,Roads & Engineering,Resolved,2026-08-27 06:15,2026-08-28 14:05,,1,Text
+PG-2026-0167,"EB pole la spark varudhu, yaaravadhu touch panna problem aagum",Tanglish,Electricity,High,77,Kuniyamuthur,South,10.973913,76.961216,Bus Stop,Electricity Dept,Resolved,2026-08-27 14:15,2026-08-28 04:21,,1,Text
+PG-2026-0168,"Road damaged after rain, many small potholes",English,Roads,Medium,57,Ramanathapuram,East,11.005854,77.00524,Bus Stop,Roads & Engineering,Resolved,2026-08-27 21:45,2026-08-31 00:45,,1,Text
+PG-2026-0169,"Garbage not collected for 3 days, bad smell",English,Sanitation,Medium,48,Kuniyamuthur,South,10.96157,76.936867,None,Health & Sanitation,Resolved,2026-08-27 22:15,2026-08-31 12:50,,1,Text
+PG-2026-0170,Morning la irundhu current illa,Tanglish,Electricity,Medium,60,Town Hall,Central,10.993259,76.966244,School,Electricity Dept,Resolved,2026-08-28 13:05,2026-08-29 22:31,,1,Text
+PG-2026-0171,சாக்கடை நிரம்பி வீடுகளுக்குள் கழிவுநீர் வருகிறது,Tamil,Sanitation,High,78,Ukkadam,South,10.99339,76.952019,None,Health & Sanitation,Resolved,2026-08-28 16:40,2026-08-29 18:16,,1,Voice
+PG-2026-0172,Loud music at night from a nearby hall,English,Others,Low,9,RS Puram,West,11.013178,76.941254,Bus Stop,General Administration,Assigned,2026-08-29 11:00,,,1,Voice
+PG-2026-0173,Mazhai ku apram road full ah damage aayiduchu,Tanglish,Roads,Medium,43,Singanallur,East,10.993544,77.019317,None,Roads & Engineering,Resolved,2026-08-29 18:10,2026-09-03 02:00,,1,Text
+PG-2026-0174,"Garbage not collected for 3 days, bad smell",English,Sanitation,Medium,57,Singanallur,East,11.013451,77.029534,School,Health & Sanitation,Resolved,2026-08-30 08:05,2026-09-03 01:53,,1,Text
+PG-2026-0175,"Live wire fallen on the road near the school, very dangerous",English,Electricity,High,81,Sundarapuram,South,10.958439,76.98403,School,Electricity Dept,Resolved,2026-08-30 08:05,2026-08-30 13:10,,1,Photo
+PG-2026-0176,"Garbage not collected for 3 days, bad smell",English,Sanitation,Medium,63,Race Course,Central,10.996942,76.974033,Bus Stop,Health & Sanitation,Resolved,2026-08-30 09:00,2026-09-03 00:02,,1,Text
+PG-2026-0177,"Street light not working for one week, area is dark at night",English,Electricity,Medium,59,Vadavalli,West,11.022672,76.888665,None,Electricity Dept,Resolved,2026-09-01 06:50,2026-09-05 02:48,,1,Text
+PG-2026-0178,Power cut for the last 6 hours in our street,English,Electricity,Medium,69,Podanur,South,10.956078,77.002733,School,Electricity Dept,Resolved,2026-09-01 18:26,2026-09-05 09:27,DG-11,8,Photo
+PG-2026-0179,Morning la irundhu current illa,Tanglish,Electricity,Medium,60,Podanur,South,10.956473,77.002545,School,Electricity Dept,Resolved,2026-09-01 19:07,2026-09-05 09:27,DG-11,8,Photo
+PG-2026-0180,Kaalai la thanni pressure kammiya irukku,Tanglish,Water,Low,23,Singanallur,East,11.002541,77.033071,Bus Stop,Water Supply,Resolved,2026-09-01 19:10,2026-09-09 08:43,,1,Voice
+PG-2026-0181,தெரு விளக்கு ஒரு வாரமாக எரியவில்லை,Tamil,Electricity,Medium,57,Podanur,South,10.955964,77.002634,School,Electricity Dept,Resolved,2026-09-01 20:15,2026-09-05 09:27,DG-11,8,Voice
+PG-2026-0182,Power cut for the last 6 hours in our street,English,Electricity,Medium,63,Podanur,South,10.956375,77.002302,School,Electricity Dept,Resolved,2026-09-01 20:53,2026-09-05 09:27,DG-11,8,Voice
+PG-2026-0183,"Street light work aagala, night full ah iruttaa irukku",Tanglish,Electricity,Medium,69,Podanur,South,10.956562,77.002653,School,Electricity Dept,Resolved,2026-09-02 00:55,2026-09-05 09:27,DG-11,8,Photo
+PG-2026-0184,Power cut for the last 6 hours in our street,English,Electricity,Medium,65,Podanur,South,10.956188,77.002733,School,Electricity Dept,Resolved,2026-09-02 03:13,2026-09-05 09:27,DG-11,8,Text
+PG-2026-0185,"Street light not working for one week, area is dark at night",English,Electricity,Medium,57,Podanur,South,10.956009,77.002825,School,Electricity Dept,Resolved,2026-09-02 05:14,2026-09-05 09:27,DG-11,8,Text
+PG-2026-0186,"Street light not working for one week, area is dark at night",English,Electricity,Medium,56,Podanur,South,10.95664,77.002595,School,Electricity Dept,Resolved,2026-09-02 05:39,2026-09-05 09:27,DG-11,8,Text
+PG-2026-0187,3 naala kudi thanni varala,Tanglish,Water,Medium,56,Town Hall,Central,11.006362,76.949539,School,Water Supply,Resolved,2026-09-02 08:20,2026-09-04 16:16,,1,Text
+PG-2026-0188,"Manhole moodi illama open ah irukku, romba danger",Tanglish,Roads,High,88,RS Puram,West,11.001032,76.961057,Bus Stop,Roads & Engineering,Under Review,2026-09-02 10:20,,,1,Text
+PG-2026-0189,Posters pasted on public wall,English,Others,Low,18,Ganapathy,North,11.043447,76.979896,None,General Administration,Resolved,2026-09-02 21:10,2026-09-08 19:38,,1,Text
+PG-2026-0190,Street light is flickering sometimes,English,Electricity,Low,27,Kuniyamuthur,South,10.955767,76.951374,None,Electricity Dept,Resolved,2026-09-03 13:05,2026-09-10 16:36,,1,Text
+PG-2026-0191,Road la neraya chinna kuzhi irukku,Tanglish,Roads,Medium,48,Sundarapuram,South,10.961542,76.973276,None,Roads & Engineering,Resolved,2026-09-03 16:40,2026-09-04 20:00,,1,Voice
+PG-2026-0192,"Road la periya kuzhi irukku, bike accident aagudhu",Tanglish,Roads,High,80,Ganapathy,North,11.034205,76.991256,Hospital,Roads & Engineering,Resolved,2026-09-04 10:05,2026-09-04 14:41,,1,Photo
+PG-2026-0193,Saakadai overflow aagi veedu kulla thanni varudhu,Tanglish,Sanitation,High,88,Saibaba Colony,North,11.026861,76.948933,Bus Stop,Health & Sanitation,Resolved,2026-09-04 21:03,2026-09-05 22:19,DG-09,3,Photo
+PG-2026-0194,Road la neraya chinna kuzhi irukku,Tanglish,Roads,Medium,63,Ganapathy,North,11.046548,76.970663,Hospital,Roads & Engineering,Resolved,2026-09-04 21:40,2026-09-08 04:49,,1,Text
+PG-2026-0195,"மூன்று நாட்களாக குப்பை அள்ளப்படவில்லை, துர்நாற்றம் வீசுகிறது",Tamil,Sanitation,Medium,50,Peelamedu,East,11.039423,77.029813,School,Health & Sanitation,Resolved,2026-09-05 08:15,2026-09-07 23:01,,1,Voice
+PG-2026-0196,"Garbage not collected for 3 days, bad smell",English,Sanitation,Medium,55,Saravanampatti,North,11.087719,77.000118,None,Health & Sanitation,In Progress,2026-09-05 09:10,,,1,Text
+PG-2026-0197,சாக்கடை நிரம்பி வீடுகளுக்குள் கழிவுநீர் வருகிறது,Tamil,Sanitation,High,89,Saibaba Colony,North,11.026997,76.94884,Bus Stop,Health & Sanitation,Resolved,2026-09-05 11:08,2026-09-05 22:19,DG-09,3,Voice
+PG-2026-0198,Road la neraya chinna kuzhi irukku,Tanglish,Roads,Medium,60,Ramanathapuram,East,10.988606,77.008072,None,Roads & Engineering,Resolved,2026-09-05 11:30,2026-09-07 16:34,,1,Text
+PG-2026-0199,"Dead animal lying on road near the bus stop for two days, very bad smell",English,Sanitation,High,88,Saibaba Colony,North,11.027434,76.949388,Bus Stop,Health & Sanitation,Resolved,2026-09-05 13:22,2026-09-05 22:19,DG-09,3,Text
+PG-2026-0200,தெருவை சுத்தம் செய்ய வேண்டும்,Tamil,Sanitation,Low,29,Gandhipuram,Central,11.011524,76.9534,Market,Health & Sanitation,Resolved,2026-09-05 16:50,2026-09-11 09:05,,1,Text
+PG-2026-0201,Garbage bin overflowing on the street,English,Sanitation,Medium,53,Kuniyamuthur,South,10.967349,76.962582,Bus Stop,Health & Sanitation,In Progress,2026-09-06 06:10,,,1,Voice
+PG-2026-0202,"Street light not working for one week, area is dark at night",English,Electricity,Medium,51,Saibaba Colony,North,11.023639,76.943944,None,Electricity Dept,Resolved,2026-09-06 11:15,2026-09-11 01:18,,1,Text
+PG-2026-0203,"Street light work aagala, night full ah iruttaa irukku",Tanglish,Electricity,Medium,46,Gandhipuram,Central,11.010489,76.962892,None,Electricity Dept,Resolved,2026-09-06 12:20,2026-09-11 01:18,,1,Text
+PG-2026-0204,Garbage bin overflowing on the street,English,Sanitation,Medium,58,Podanur,South,10.956992,76.991408,None,Health & Sanitation,Resolved,2026-09-06 17:50,2026-09-08 12:22,,1,Text
+PG-2026-0205,"Water pipe leaking near the hospital, water getting wasted",English,Water,Medium,68,Ramanathapuram,East,10.998443,76.998417,Hospital,Water Supply,Resolved,2026-09-07 14:50,2026-09-10 04:09,,1,Text
+PG-2026-0206,குடிநீர் குழாய் உடைந்து தண்ணீர் வீணாகிறது,Tamil,Water,Medium,62,Ukkadam,South,10.999689,76.971502,Hospital,Water Supply,Resolved,2026-09-07 20:20,2026-09-10 23:35,,1,Photo
+PG-2026-0207,Garbage bin overflowing on the street,English,Sanitation,Medium,58,Saibaba Colony,North,11.013395,76.94269,School,Health & Sanitation,Resolved,2026-09-08 11:00,2026-09-09 12:34,,1,Voice
+PG-2026-0208,Loud music at night from a nearby hall,English,Others,Low,29,Gandhipuram,Central,11.00572,76.962915,Bus Stop,General Administration,Resolved,2026-09-08 12:30,2026-09-10 20:43,,1,Voice
+PG-2026-0209,காலையில் தண்ணீர் அழுத்தம் குறைவாக உள்ளது,Tamil,Water,Low,26,Kuniyamuthur,South,10.963453,76.946678,Market,Water Supply,Resolved,2026-09-08 16:45,2026-09-14 08:45,,1,Text
+PG-2026-0210,"மின்மாற்றியில் தீப்பொறி வருகிறது, உடனே சரி செய்யவும்",Tamil,Electricity,High,80,Ramanathapuram,East,10.987207,76.992926,Bus Stop,Electricity Dept,Under Review,2026-09-08 18:05,,,1,Voice
+PG-2026-0211,Saakadai overflow aagi veedu kulla thanni varudhu,Tanglish,Sanitation,High,81,Town Hall,Central,10.999377,76.959612,School,Health & Sanitation,Resolved,2026-09-09 12:50,2026-09-09 17:26,,1,Text
+PG-2026-0212,Footpath tiles are slightly broken,English,Roads,Low,25,Singanallur,East,10.991529,77.017692,None,Roads & Engineering,Resolved,2026-09-09 13:20,2026-09-16 17:54,,1,Text
+PG-2026-0213,"Street light work aagala, night full ah iruttaa irukku",Tanglish,Electricity,Medium,54,Town Hall,Central,11.006158,76.950355,None,Electricity Dept,Resolved,2026-09-09 20:20,2026-09-12 01:50,,1,Voice
+PG-2026-0214,Kaalai la thanni pressure kammiya irukku,Tanglish,Water,Low,8,Sundarapuram,South,10.968189,76.985314,None,Water Supply,Resolved,2026-09-10 11:45,2026-09-19 04:08,,1,Text
+PG-2026-0215,Water pressure is low in the morning,English,Water,Low,7,Race Course,Central,11.011275,76.974603,None,Water Supply,Resolved,2026-09-10 21:15,2026-09-17 15:29,,1,Photo
+PG-2026-0216,"Main water pipe burst near the school, water flooding the street",English,Water,High,92,Ganapathy,North,11.035968,76.974083,School,Water Supply,Resolved,2026-09-11 15:20,2026-09-12 08:58,,1,Text
+PG-2026-0217,"Dead animal lying on road near the hospital for two days, very bad smell",English,Sanitation,High,84,Saravanampatti,North,11.076838,77.002872,Hospital,Health & Sanitation,Resolved,2026-09-11 16:10,2026-09-13 03:23,,1,Text
+PG-2026-0218,பூங்காவில் இருக்கை உடைந்துள்ளது,Tamil,Others,Low,10,Ganapathy,North,11.036837,76.989622,Market,General Administration,Resolved,2026-09-11 21:40,2026-09-21 14:53,,1,Voice
+PG-2026-0219,Kuppai thotti full ah overflow aagudhu,Tanglish,Sanitation,Medium,44,Town Hall,Central,10.996072,76.968235,None,Health & Sanitation,Resolved,2026-09-12 19:20,2026-09-15 03:32,,1,Voice
+PG-2026-0220,Kaalai la thanni pressure kammiya irukku,Tanglish,Water,Low,10,Kuniyamuthur,South,10.955195,76.936793,None,Water Supply,Resolved,2026-09-12 22:50,2026-09-16 07:05,,1,Text
+PG-2026-0221,"Live wire fallen on the road near the school, very dangerous",English,Electricity,High,83,Saravanampatti,North,11.074585,76.997614,School,Electricity Dept,Resolved,2026-09-13 13:10,2026-09-14 22:47,,1,Voice
+PG-2026-0222,Street light is flickering sometimes,English,Electricity,Low,10,Race Course,Central,10.9995,76.980921,None,Electricity Dept,Resolved,2026-09-13 13:15,2026-09-20 14:37,,1,Text
+PG-2026-0223,"Road damaged after rain, many small potholes",English,Roads,Medium,45,Vadavalli,West,11.031493,76.914677,None,Roads & Engineering,Resolved,2026-09-14 16:30,2026-09-17 15:14,,1,Photo
+PG-2026-0224,Kuppai thotti full ah overflow aagudhu,Tanglish,Sanitation,Medium,49,Saibaba Colony,North,11.032761,76.929953,None,Health & Sanitation,Resolved,2026-09-14 21:50,2026-09-18 17:40,,1,Text
+PG-2026-0225,Street light konjam flicker aagudhu,Tanglish,Electricity,Low,34,Town Hall,Central,10.988105,76.968307,School,Electricity Dept,Resolved,2026-09-15 08:00,2026-09-23 19:01,,1,Text
+PG-2026-0226,"Large pothole on the road, difficult for vehicles",English,Roads,Medium,54,Kuniyamuthur,South,10.953573,76.945262,None,Roads & Engineering,Resolved,2026-09-16 09:20,2026-09-17 23:04,,1,Text
+PG-2026-0227,Road la neraya chinna kuzhi irukku,Tanglish,Roads,Medium,41,RS Puram,West,11.00134,76.950879,None,Roads & Engineering,Resolved,2026-09-16 11:15,2026-09-21 05:18,,1,Voice
+PG-2026-0228,Park la bench udanjirukku,Tanglish,Others,Low,7,Race Course,Central,10.989253,76.965819,None,General Administration,Resolved,2026-09-17 10:40,2026-09-25 04:22,,1,Voice
+PG-2026-0229,"Large pothole on the road, difficult for vehicles",English,Roads,Medium,44,Race Course,Central,10.991717,76.975169,Market,Roads & Engineering,Resolved,2026-09-17 15:30,2026-09-21 18:37,,1,Text
+PG-2026-0230,Footpath tiles konjam udanjirukku,Tanglish,Roads,Low,24,Saibaba Colony,North,11.037174,76.937491,None,Roads & Engineering,In Progress,2026-09-17 17:00,,,1,Text
+PG-2026-0231,"Water pipe leaking near the market, water getting wasted",English,Water,Medium,51,Singanallur,East,11.003427,77.040471,Market,Water Supply,Resolved,2026-09-18 07:05,2026-09-22 08:09,,1,Text
+PG-2026-0232,3 naala kudi thanni varala,Tanglish,Water,Medium,41,Gandhipuram,Central,11.029019,76.975384,None,Water Supply,Resolved,2026-09-18 13:05,2026-09-22 01:13,,1,Text
+PG-2026-0233,"Road caved in near the hospital, vehicles cannot pass",English,Roads,High,95,Ganapathy,North,11.034187,76.986717,Hospital,Roads & Engineering,Resolved,2026-09-18 13:20,2026-09-19 18:49,,1,Text
+PG-2026-0234,Pipe leak aagi thanni waste aagudhu,Tanglish,Water,Medium,55,Podanur,South,10.962213,76.986569,Bus Stop,Water Supply,Under Review,2026-09-19 13:15,,,1,Text
+PG-2026-0235,"Live wire fallen on the road near the school, very dangerous",English,Electricity,High,94,Peelamedu,East,11.042197,77.028458,School,Electricity Dept,Resolved,2026-09-19 20:30,2026-09-20 14:24,,1,Text
+PG-2026-0236,Posters pasted on public wall,English,Others,Low,5,Vadavalli,West,11.019889,76.911163,None,General Administration,Under Review,2026-09-20 07:00,,,1,Text
+PG-2026-0237,Footpath tiles konjam udanjirukku,Tanglish,Roads,Low,32,Saibaba Colony,North,11.014817,76.938229,Bus Stop,Roads & Engineering,Resolved,2026-09-20 07:20,2026-09-23 05:37,,1,Text
+PG-2026-0238,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,61,Ukkadam,South,10.994454,76.950714,None,General Administration,Resolved,2026-09-20 10:20,2026-09-23 17:59,,1,Photo
+PG-2026-0239,"Big tree branch hanging over the road near the hospital, may fall anytime",English,Others,High,87,Podanur,South,10.966113,76.986181,Hospital,General Administration,Resolved,2026-09-20 13:50,2026-09-21 01:11,,1,Text
+PG-2026-0240,Electric meter box cover is broken,English,Electricity,Low,25,Saibaba Colony,North,11.026651,76.939934,Hospital,Electricity Dept,Resolved,2026-09-20 15:30,2026-09-28 13:08,,1,Photo
+PG-2026-0241,காலையில் தண்ணீர் அழுத்தம் குறைவாக உள்ளது,Tamil,Water,Low,6,Saibaba Colony,North,11.038361,76.93941,None,Water Supply,Resolved,2026-09-20 17:40,2026-09-23 07:47,,1,Photo
+PG-2026-0242,"மூன்று நாட்களாக குப்பை அள்ளப்படவில்லை, துர்நாற்றம் வீசுகிறது",Tamil,Sanitation,Medium,52,RS Puram,West,11.00644,76.94468,None,Health & Sanitation,Assigned,2026-09-21 06:10,,,1,Voice
+PG-2026-0243,"Large pothole on the road, difficult for vehicles",English,Roads,Medium,51,Sundarapuram,South,10.961785,76.988245,None,Roads & Engineering,Resolved,2026-09-21 08:20,2026-09-24 04:16,,1,Photo
+PG-2026-0244,Street needs sweeping,English,Sanitation,Low,27,Sundarapuram,South,10.958721,76.982184,None,Health & Sanitation,Resolved,2026-09-21 13:20,2026-09-25 04:09,,1,Text
+PG-2026-0245,"Water pipe leaking near the hospital, water getting wasted",English,Water,Medium,62,Ganapathy,North,11.045644,76.968776,Hospital,Water Supply,Resolved,2026-09-21 16:10,2026-09-23 19:06,,1,Text
+PG-2026-0246,Street konjam sweep pannanum,Tanglish,Sanitation,Low,14,Town Hall,Central,10.984566,76.964614,None,Health & Sanitation,Resolved,2026-09-21 16:40,2026-09-25 01:32,,1,Voice
+PG-2026-0247,Park la bench udanjirukku,Tanglish,Others,Low,24,Saravanampatti,North,11.073179,76.994137,None,General Administration,Resolved,2026-09-21 17:20,2026-09-30 00:55,,1,Photo
+PG-2026-0248,"Large pothole on the road, difficult for vehicles",English,Roads,Medium,47,Peelamedu,East,11.029671,77.020047,None,Roads & Engineering,Resolved,2026-09-21 17:45,2026-09-25 01:14,,1,Text
+PG-2026-0249,Electric pole leaning and sparking near the market,English,Electricity,High,82,Kuniyamuthur,South,10.965548,76.950652,Market,Electricity Dept,Resolved,2026-09-22 10:30,2026-09-23 17:55,,1,Text
+PG-2026-0250,Footpath tiles are slightly broken,English,Roads,Low,28,Vadavalli,West,11.013196,76.908213,None,Roads & Engineering,Resolved,2026-09-22 13:40,2026-10-01 06:22,,1,Text
+PG-2026-0251,"Road damaged after rain, many small potholes",English,Roads,Medium,53,Ukkadam,South,10.986729,76.951056,None,Roads & Engineering,Resolved,2026-09-22 14:30,2026-09-27 02:16,,1,Text
+PG-2026-0252,Stray dogs attacking children near the market,English,Others,High,80,Saibaba Colony,North,11.022103,76.951923,Market,General Administration,Resolved,2026-09-22 18:05,2026-09-24 02:37,,1,Photo
+PG-2026-0253,"Big tree branch hanging over the road near the bus stop, may fall anytime",English,Others,High,77,Town Hall,Central,11.007879,76.965358,Bus Stop,General Administration,Resolved,2026-09-23 06:00,2026-09-24 14:44,,1,Text
+PG-2026-0254,"Street light work aagala, night full ah iruttaa irukku",Tanglish,Electricity,Medium,41,Saravanampatti,North,11.075312,76.995633,None,Electricity Dept,Resolved,2026-09-23 07:10,2026-09-26 04:20,,1,Text
+PG-2026-0255,மழைக்குப் பிறகு சாலை முழுவதும் சேதமடைந்துள்ளது,Tamil,Roads,Medium,62,Sundarapuram,South,10.965585,76.984074,None,Roads & Engineering,Resolved,2026-09-24 13:45,2026-09-27 03:36,,1,Voice
+PG-2026-0256,Footpath tiles konjam udanjirukku,Tanglish,Roads,Low,30,Kuniyamuthur,South,10.952874,76.949472,Hospital,Roads & Engineering,Resolved,2026-09-24 18:10,2026-09-30 09:02,,1,Voice
+PG-2026-0257,Transformer sparking and smoke coming out near the school,English,Electricity,High,86,Saravanampatti,North,11.075275,76.988786,School,Electricity Dept,Resolved,2026-09-25 10:10,2026-09-26 12:20,,1,Text
+PG-2026-0258,No drinking water supply for 3 days,English,Water,Medium,50,RS Puram,West,11.013544,76.956329,School,Water Supply,Resolved,2026-09-25 13:50,2026-09-27 18:13,,1,Text
+PG-2026-0259,Speed breaker paint has faded,English,Roads,Low,19,Singanallur,East,11.001438,77.018474,None,Roads & Engineering,Resolved,2026-09-25 14:05,2026-10-02 22:32,,1,Photo
+PG-2026-0260,Kaalai la thanni pressure kammiya irukku,Tanglish,Water,Low,23,Singanallur,East,11.004819,77.031903,Bus Stop,Water Supply,Resolved,2026-09-25 15:40,2026-10-03 15:08,,1,Text
+PG-2026-0261,"Street light work aagala, night full ah iruttaa irukku",Tanglish,Electricity,Medium,45,Kuniyamuthur,South,10.967247,76.938944,None,Electricity Dept,Resolved,2026-09-26 07:45,2026-09-27 21:03,,1,Voice
+PG-2026-0262,Electric meter box cover is broken,English,Electricity,Low,29,Kuniyamuthur,South,10.964933,76.961468,Market,Electricity Dept,Resolved,2026-09-26 08:40,2026-10-01 07:47,,1,Text
+PG-2026-0263,Park bench broken,English,Others,Low,27,Ganapathy,North,11.046216,76.975987,None,General Administration,Resolved,2026-09-26 10:15,2026-10-03 10:41,,1,Text
+PG-2026-0264,Street light konjam flicker aagudhu,Tanglish,Electricity,Low,13,Sundarapuram,South,10.968082,76.988176,None,Electricity Dept,Resolved,2026-09-26 11:05,2026-09-28 17:21,,1,Voice
+PG-2026-0265,Footpath tiles konjam udanjirukku,Tanglish,Roads,Low,15,Race Course,Central,10.989127,76.978387,Bus Stop,Roads & Engineering,Resolved,2026-09-26 14:20,2026-10-03 11:56,,1,Voice
+PG-2026-0266,Speed breaker paint has faded,English,Roads,Low,34,Singanallur,East,11.006123,77.022496,Hospital,Roads & Engineering,Resolved,2026-09-26 21:30,2026-09-29 13:02,,1,Photo
+PG-2026-0267,மூன்று நாட்களாக குடிநீர் வரவில்லை,Tamil,Water,Medium,59,RS Puram,West,11.00639,76.935455,Hospital,Water Supply,Resolved,2026-09-27 08:20,2026-09-30 09:44,,1,Photo
+PG-2026-0268,தெரு விளக்கு சில நேரம் மின்னுகிறது,Tamil,Electricity,Low,24,Kuniyamuthur,South,10.95436,76.960726,None,Electricity Dept,Resolved,2026-09-27 19:05,2026-09-30 16:23,,1,Text
+PG-2026-0269,"Street light work aagala, night full ah iruttaa irukku",Tanglish,Electricity,Medium,69,Gandhipuram,Central,11.022231,76.953922,Bus Stop,Electricity Dept,Resolved,2026-09-27 22:09,2026-09-30 09:19,DG-01,4,Text
+PG-2026-0270,"Street light not working for one week, area is dark at night",English,Electricity,Medium,69,Gandhipuram,Central,11.022219,76.95342,Bus Stop,Electricity Dept,Resolved,2026-09-28 12:19,2026-09-30 09:19,DG-01,4,Voice
+PG-2026-0271,"Street light work aagala, night full ah iruttaa irukku",Tanglish,Electricity,Medium,57,Sundarapuram,South,10.959181,76.985208,None,Electricity Dept,Resolved,2026-09-28 12:40,2026-09-30 01:57,,1,Text
+PG-2026-0272,தெரு விளக்கு சில நேரம் மின்னுகிறது,Tamil,Electricity,Low,27,Singanallur,East,11.001244,77.019228,None,Electricity Dept,In Progress,2026-09-28 13:10,,,1,Text
+PG-2026-0273,"Street light not working for one week, area is dark at night",English,Electricity,Medium,54,Gandhipuram,Central,11.022478,76.953177,Bus Stop,Electricity Dept,Resolved,2026-09-28 14:18,2026-09-30 09:19,DG-01,4,Text
+PG-2026-0274,Mazhai ku apram road full ah damage aayiduchu,Tanglish,Roads,Medium,53,RS Puram,West,11.007894,76.956142,None,Roads & Engineering,Resolved,2026-09-28 21:45,2026-10-03 11:57,,1,Text
+PG-2026-0275,"Street light not working for one week, area is dark at night",English,Electricity,Medium,49,Gandhipuram,Central,11.022617,76.953822,Bus Stop,Electricity Dept,Resolved,2026-09-28 22:48,2026-09-30 09:19,DG-01,4,Text
+PG-2026-0276,"Main pipe udanjiduchu, street full ah thanni",Tanglish,Water,High,75,Race Course,Central,10.999266,76.978819,None,Water Supply,Resolved,2026-09-29 10:50,2026-09-30 05:18,,1,Text
+PG-2026-0277,Transformer sparking and smoke coming out near the market,English,Electricity,High,85,Race Course,Central,11.001492,76.984383,Market,Electricity Dept,Resolved,2026-09-29 14:30,2026-09-30 11:31,,1,Text
+PG-2026-0278,Kaalai la thanni pressure kammiya irukku,Tanglish,Water,Low,34,Sundarapuram,South,10.954521,76.978261,School,Water Supply,Resolved,2026-09-29 14:45,2026-10-04 13:26,,1,Voice
+PG-2026-0279,Footpath tiles konjam udanjirukku,Tanglish,Roads,Low,19,Town Hall,Central,10.989779,76.957444,None,Roads & Engineering,Resolved,2026-09-29 15:05,2026-10-09 03:43,,1,Text
+PG-2026-0280,Garbage bin overflowing on the street,English,Sanitation,Medium,42,Saibaba Colony,North,11.038822,76.937548,None,Health & Sanitation,Resolved,2026-09-30 14:20,2026-10-03 03:50,,1,Text
+PG-2026-0281,Kuppai thotti full ah overflow aagudhu,Tanglish,Sanitation,Medium,55,Sundarapuram,South,10.952341,76.98003,None,Health & Sanitation,Resolved,2026-09-30 20:05,2026-10-02 22:34,,1,Text
+PG-2026-0282,Kaalai la thanni pressure kammiya irukku,Tanglish,Water,Low,22,Ganapathy,North,11.048514,76.990595,Market,Water Supply,Under Review,2026-09-30 20:10,,,1,Photo
+PG-2026-0283,Speed breaker paint has faded,English,Roads,Low,16,Ganapathy,North,11.044253,76.968367,None,Roads & Engineering,Resolved,2026-10-01 08:50,2026-10-07 16:47,,1,Text
+PG-2026-0284,"Road la periya kuzhi irukku, bike accident aagudhu",Tanglish,Roads,High,86,Town Hall,Central,11.006122,76.963983,Hospital,Roads & Engineering,Resolved,2026-10-01 13:20,2026-10-02 16:56,,1,Text
+PG-2026-0285,Park la bench udanjirukku,Tanglish,Others,Low,29,Kuniyamuthur,South,10.963717,76.93912,Hospital,General Administration,Resolved,2026-10-01 16:30,2026-10-10 15:53,,1,Voice
+PG-2026-0286,Garbage bin overflowing on the street,English,Sanitation,Medium,60,RS Puram,West,10.998483,76.95895,None,Health & Sanitation,Resolved,2026-10-01 22:15,2026-10-04 13:46,,1,Voice
+PG-2026-0287,நடைபாதை ஓடுகள் சற்று உடைந்துள்ளன,Tamil,Roads,Low,21,Ukkadam,South,10.99633,76.960458,None,Roads & Engineering,Resolved,2026-10-02 12:45,2026-10-08 10:05,,1,Voice
+PG-2026-0288,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,44,Race Course,Central,11.009552,76.974197,None,General Administration,Resolved,2026-10-02 17:15,2026-10-05 11:59,,1,Photo
+PG-2026-0289,"Water pipe leaking near the school, water getting wasted",English,Water,Medium,55,Vadavalli,West,11.022727,76.905351,School,Water Supply,Resolved,2026-10-02 17:15,2026-10-04 22:40,,1,Text
+PG-2026-0290,காலையில் தண்ணீர் அழுத்தம் குறைவாக உள்ளது,Tamil,Water,Low,6,Race Course,Central,11.004894,76.97231,None,Water Supply,Resolved,2026-10-02 20:05,2026-10-12 14:27,,1,Text
+PG-2026-0291,Loud music at night from a nearby hall,English,Others,Low,10,Town Hall,Central,11.003207,76.961396,None,General Administration,In Progress,2026-10-03 08:20,,,1,Voice
+PG-2026-0292,"பெரிய மரக்கிளை சாலையின் மேல் தொங்குகிறது, எந்த நேரமும் விழலாம்",Tamil,Others,High,80,Podanur,South,10.951659,76.980202,Market,General Administration,In Progress,2026-10-03 10:00,,,1,Text
+PG-2026-0293,"Sewage water mixing with drinking water, people falling sick",English,Water,High,86,Kuniyamuthur,South,10.977002,76.953726,None,Water Supply,In Progress,2026-10-04 06:20,,,1,Text
+PG-2026-0294,"Road damaged after rain, many small potholes",English,Roads,Medium,41,Saibaba Colony,North,11.024839,76.947606,None,Roads & Engineering,Resolved,2026-10-04 19:00,2026-10-06 12:42,,1,Voice
+PG-2026-0295,Road la neraya chinna kuzhi irukku,Tanglish,Roads,Medium,54,Kuniyamuthur,South,10.974502,76.962552,None,Roads & Engineering,Resolved,2026-10-05 16:05,2026-10-10 13:58,,1,Text
+PG-2026-0296,Power cut for the last 6 hours in our street,English,Electricity,Medium,44,Gandhipuram,Central,11.026237,76.969799,Bus Stop,Electricity Dept,Resolved,2026-10-06 13:50,2026-10-08 05:26,,1,Text
+PG-2026-0297,Street konjam sweep pannanum,Tanglish,Sanitation,Low,19,Gandhipuram,Central,11.021401,76.957689,None,Health & Sanitation,Resolved,2026-10-06 15:20,2026-10-12 15:13,,1,Photo
+PG-2026-0298,"Dead animal lying on road near the school for two days, very bad smell",English,Sanitation,High,99,Gandhipuram,Central,11.013847,76.970309,School,Health & Sanitation,Assigned,2026-10-07 15:57,,DG-04,4,Text
+PG-2026-0299,"Dead animal lying on road near the school for two days, very bad smell",English,Sanitation,High,92,Gandhipuram,Central,11.013772,76.970793,School,Health & Sanitation,Assigned,2026-10-07 18:45,,DG-04,4,Text
+PG-2026-0300,Saakadai overflow aagi veedu kulla thanni varudhu,Tanglish,Sanitation,High,92,Gandhipuram,Central,11.01367,76.970609,School,Health & Sanitation,Assigned,2026-10-08 05:59,,DG-04,4,Photo
+PG-2026-0301,Street light konjam flicker aagudhu,Tanglish,Electricity,Low,23,Vadavalli,West,11.011085,76.909263,None,Electricity Dept,In Progress,2026-10-08 07:10,,,1,Voice
+PG-2026-0302,"Drain overflowing into houses near the school, mosquitoes and bad smell",English,Sanitation,High,97,Gandhipuram,Central,11.014362,76.970092,School,Health & Sanitation,Assigned,2026-10-08 15:29,,DG-04,4,Text
+PG-2026-0303,சாக்கடை நிரம்பி வீடுகளுக்குள் கழிவுநீர் வருகிறது,Tamil,Sanitation,High,73,Saravanampatti,North,11.066612,77.010014,None,Health & Sanitation,Resolved,2026-10-08 16:10,2026-10-08 23:45,,1,Text
+PG-2026-0304,"Large pothole on the road, difficult for vehicles",English,Roads,Medium,52,Saravanampatti,North,11.086192,77.005784,None,Roads & Engineering,Resolved,2026-10-08 16:15,2026-10-11 21:08,,1,Text
+PG-2026-0305,"Sewage water mixing with drinking water, people falling sick",English,Water,High,90,Ukkadam,South,10.985278,76.95267,School,Water Supply,Resolved,2026-10-09 14:50,2026-10-10 01:53,,1,Text
+PG-2026-0306,"Large pothole on the road, difficult for vehicles",English,Roads,Medium,47,Peelamedu,East,11.016559,77.023662,None,Roads & Engineering,Resolved,2026-10-10 07:15,2026-10-13 20:48,,1,Voice
+PG-2026-0307,Street light is flickering sometimes,English,Electricity,Low,15,Ukkadam,South,10.978254,76.970921,Hospital,Electricity Dept,Resolved,2026-10-10 07:45,2026-10-18 11:01,,1,Text
+PG-2026-0308,Power cut for the last 6 hours in our street,English,Electricity,Medium,42,Peelamedu,East,11.027642,77.030406,None,Electricity Dept,Resolved,2026-10-10 16:50,2026-10-13 11:35,,1,Photo
+PG-2026-0309,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,63,Saravanampatti,North,11.086873,77.000874,Bus Stop,General Administration,Resolved,2026-10-10 21:00,2026-10-13 10:51,,1,Voice
+PG-2026-0310,"Mosquito problem increasing, fogging needed",English,Others,Medium,51,Saibaba Colony,North,11.020251,76.937268,None,General Administration,Resolved,2026-10-11 08:50,2026-10-16 03:23,,1,Text
+PG-2026-0311,Kaalai la thanni pressure kammiya irukku,Tanglish,Water,Low,25,Ganapathy,North,11.044315,76.973636,Hospital,Water Supply,Resolved,2026-10-11 20:05,2026-10-19 13:32,,1,Text
+PG-2026-0312,"Manhole moodi illama open ah irukku, romba danger",Tanglish,Roads,High,92,RS Puram,West,11.007803,76.940047,Market,Roads & Engineering,Resolved,2026-10-11 23:33,2026-10-12 12:39,DG-12,3,Photo
+PG-2026-0313,"Huge pothole in the middle of the road near the market, two bikes fell today",English,Roads,High,80,RS Puram,West,11.007069,76.940654,Market,Roads & Engineering,Resolved,2026-10-12 01:10,2026-10-12 12:39,DG-12,3,Text
+PG-2026-0314,Open manhole on main road near the market without any cover,English,Roads,High,92,RS Puram,West,11.0071,76.940275,Market,Roads & Engineering,Resolved,2026-10-12 01:50,2026-10-12 12:39,DG-12,3,Voice
+PG-2026-0315,மழைக்குப் பிறகு சாலை முழுவதும் சேதமடைந்துள்ளது,Tamil,Roads,Medium,45,Peelamedu,East,11.02288,77.020081,None,Roads & Engineering,Resolved,2026-10-12 06:30,2026-10-14 22:23,,1,Voice
+PG-2026-0316,Footpath tiles konjam udanjirukku,Tanglish,Roads,Low,22,Ganapathy,North,11.041199,76.971185,Bus Stop,Roads & Engineering,Resolved,2026-10-12 08:50,2026-10-22 03:08,,1,Text
+PG-2026-0317,Kaalai la thanni pressure kammiya irukku,Tanglish,Water,Low,11,Sundarapuram,South,10.943794,76.973159,None,Water Supply,Resolved,2026-10-12 10:50,2026-10-19 03:34,,1,Text
+PG-2026-0318,"Manhole moodi illama open ah irukku, romba danger",Tanglish,Roads,High,82,Sundarapuram,South,10.947582,76.978616,None,Roads & Engineering,Resolved,2026-10-12 12:15,2026-10-13 23:52,,1,Text
+PG-2026-0319,Footpath tiles konjam udanjirukku,Tanglish,Roads,Low,15,Sundarapuram,South,10.955194,76.96233,Hospital,Roads & Engineering,Resolved,2026-10-13 12:00,2026-10-23 04:20,,1,Text
+PG-2026-0320,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,49,Town Hall,Central,10.985329,76.963578,Bus Stop,General Administration,Resolved,2026-10-13 20:05,2026-10-17 09:24,,1,Voice
+PG-2026-0321,Park bench broken,English,Others,Low,9,Race Course,Central,11.00386,76.977307,None,General Administration,Resolved,2026-10-13 22:20,2026-10-21 14:42,,1,Text
+PG-2026-0322,Posters pasted on public wall,English,Others,Low,20,Podanur,South,10.967075,76.994085,None,General Administration,Resolved,2026-10-14 06:45,2026-10-22 22:32,,1,Text
+PG-2026-0323,"Water pipe leaking near the hospital, water getting wasted",English,Water,Medium,57,Sundarapuram,South,10.945528,76.986898,Hospital,Water Supply,Resolved,2026-10-14 09:20,2026-10-18 16:39,,1,Text
+PG-2026-0324,Park la bench udanjirukku,Tanglish,Others,Low,5,Vadavalli,West,11.023549,76.905319,None,General Administration,Resolved,2026-10-14 09:50,2026-10-22 07:53,,1,Text
+PG-2026-0325,"Large pothole on the road, difficult for vehicles",English,Roads,Medium,64,Gandhipuram,Central,11.010334,76.97755,Bus Stop,Roads & Engineering,Resolved,2026-10-14 15:10,2026-10-16 19:58,,1,Text
+PG-2026-0326,Pipe leak aagi thanni waste aagudhu,Tanglish,Water,Medium,61,Saravanampatti,North,11.077469,77.001909,Hospital,Water Supply,Resolved,2026-10-14 15:40,2026-10-18 06:25,,1,Text
+PG-2026-0327,காலையில் தண்ணீர் அழுத்தம் குறைவாக உள்ளது,Tamil,Water,Low,5,Sundarapuram,South,10.951863,76.976664,None,Water Supply,Resolved,2026-10-14 21:40,2026-10-24 03:46,,1,Text
+PG-2026-0328,Kaalai la thanni pressure kammiya irukku,Tanglish,Water,Low,32,Vadavalli,West,11.014413,76.892131,Market,Water Supply,Under Review,2026-10-15 07:20,,,1,Text
+PG-2026-0329,Stray dogs attacking children near the school,English,Others,High,88,Saravanampatti,North,11.081949,76.987544,School,General Administration,Resolved,2026-10-15 22:50,2026-10-16 18:12,,1,Text
+PG-2026-0330,"பெரிய மரக்கிளை சாலையின் மேல் தொங்குகிறது, எந்த நேரமும் விழலாம்",Tamil,Others,High,89,Ganapathy,North,11.048716,76.971905,School,General Administration,Resolved,2026-10-16 15:16,2026-10-17 10:30,DG-05,7,Voice
+PG-2026-0331,"Big tree branch hanging over the road near the school, may fall anytime",English,Others,High,86,Ganapathy,North,11.048496,76.971877,School,General Administration,Resolved,2026-10-16 15:34,2026-10-17 10:30,DG-05,7,Photo
+PG-2026-0332,Power cut for the last 6 hours in our street,English,Electricity,Medium,50,Race Course,Central,11.007829,76.980538,None,Electricity Dept,Resolved,2026-10-16 16:45,2026-10-18 08:23,,1,Text
+PG-2026-0333,"Big tree branch hanging over the road near the school, may fall anytime",English,Others,High,90,Ganapathy,North,11.047907,76.971544,School,General Administration,Resolved,2026-10-16 18:41,2026-10-17 10:30,DG-05,7,Text
+PG-2026-0334,"பெரிய மரக்கிளை சாலையின் மேல் தொங்குகிறது, எந்த நேரமும் விழலாம்",Tamil,Others,High,87,Ganapathy,North,11.048299,76.971401,School,General Administration,Resolved,2026-10-16 18:44,2026-10-17 10:30,DG-05,7,Text
+PG-2026-0335,"Big tree branch hanging over the road near the school, may fall anytime",English,Others,High,99,Ganapathy,North,11.048269,76.97157,School,General Administration,Resolved,2026-10-16 19:27,2026-10-17 10:30,DG-05,7,Text
+PG-2026-0336,Stray dogs attacking children near the school,English,Others,High,97,Ganapathy,North,11.048239,76.971928,School,General Administration,Resolved,2026-10-17 00:22,2026-10-17 10:30,DG-05,7,Text
+PG-2026-0337,"Big tree branch hanging over the road near the school, may fall anytime",English,Others,High,95,Ganapathy,North,11.047967,76.971883,School,General Administration,Resolved,2026-10-17 15:59,2026-10-17 16:59,DG-05,7,Text
+PG-2026-0338,Loud music at night from a nearby hall,English,Others,Low,25,Saibaba Colony,North,11.02791,76.931549,None,General Administration,Resolved,2026-10-17 17:05,2026-10-27 04:51,,1,Text
+PG-2026-0339,Water pressure is low in the morning,English,Water,Low,30,Gandhipuram,Central,11.005952,76.958287,Hospital,Water Supply,Resolved,2026-10-18 13:45,2026-10-21 07:53,,1,Text
+PG-2026-0340,Open manhole on main road near the school without any cover,English,Roads,High,96,Kuniyamuthur,South,10.974412,76.957537,School,Roads & Engineering,Resolved,2026-10-18 18:17,2026-10-19 08:25,DG-02,8,Text
+PG-2026-0341,மூடி இல்லாத சாக்கடை குழி திறந்து கிடக்கிறது,Tamil,Roads,High,98,Kuniyamuthur,South,10.974265,76.957771,School,Roads & Engineering,Resolved,2026-10-18 19:52,2026-10-19 08:25,DG-02,8,Text
+PG-2026-0342,Garbage bin overflowing on the street,English,Sanitation,Medium,44,Sundarapuram,South,10.955394,76.988192,Market,Health & Sanitation,Resolved,2026-10-18 20:40,2026-10-22 04:21,,1,Text
+PG-2026-0343,"Road la periya kuzhi irukku, bike accident aagudhu",Tanglish,Roads,High,96,Kuniyamuthur,South,10.974061,76.957509,School,Roads & Engineering,Resolved,2026-10-18 21:26,2026-10-19 08:25,DG-02,8,Text
+PG-2026-0344,Open manhole on main road near the school without any cover,English,Roads,High,100,Kuniyamuthur,South,10.974334,76.957347,School,Roads & Engineering,Resolved,2026-10-19 02:21,2026-10-19 08:25,DG-02,8,Text
+PG-2026-0345,"சாலையில் பெரிய பள்ளம் உள்ளது, இன்று இரண்டு பைக் விபத்து நடந்தது",Tamil,Roads,High,92,Kuniyamuthur,South,10.973934,76.957092,School,Roads & Engineering,Resolved,2026-10-19 04:47,2026-10-19 08:25,DG-02,8,Text
+PG-2026-0346,பிரதான குழாய் உடைந்து தெரு முழுவதும் தண்ணீர் பெருக்கெடுக்கிறது,Tamil,Water,High,82,Kuniyamuthur,South,10.975691,76.948877,Bus Stop,Water Supply,Resolved,2026-10-19 09:50,2026-10-19 18:46,,1,Voice
+PG-2026-0347,"சாலையில் பெரிய பள்ளம் உள்ளது, இன்று இரண்டு பைக் விபத்து நடந்தது",Tamil,Roads,High,100,Kuniyamuthur,South,10.973953,76.957771,School,Roads & Engineering,Resolved,2026-10-19 09:54,2026-10-19 10:54,DG-02,8,Voice
+PG-2026-0348,காலை முதல் மின்சாரம் இல்லை,Tamil,Electricity,Medium,43,RS Puram,West,11.004975,76.952854,None,Electricity Dept,Resolved,2026-10-19 11:20,2026-10-23 07:44,,1,Voice
+PG-2026-0349,"Live wire fallen on the road near the hospital, very dangerous",English,Electricity,High,84,Saravanampatti,North,11.074901,76.991706,Hospital,Electricity Dept,Resolved,2026-10-19 11:50,2026-10-20 21:08,,1,Photo
+PG-2026-0350,"Huge pothole in the middle of the road near the school, two bikes fell today",English,Roads,High,100,Kuniyamuthur,South,10.974186,76.957107,School,Roads & Engineering,Resolved,2026-10-19 13:39,2026-10-19 14:39,DG-02,8,Text
+PG-2026-0351,Public tap is dripping,English,Water,Low,19,Sundarapuram,South,10.954546,76.967897,None,Water Supply,Resolved,2026-10-19 15:20,2026-10-27 04:00,,1,Photo
+PG-2026-0352,"Street light not working for one week, area is dark at night",English,Electricity,Medium,50,Kuniyamuthur,South,10.955307,76.946985,None,Electricity Dept,Resolved,2026-10-19 18:40,2026-10-23 04:02,,1,Text
+PG-2026-0353,Open manhole on main road near the school without any cover,English,Roads,High,96,Kuniyamuthur,South,10.97429,76.957841,School,Roads & Engineering,Resolved,2026-10-19 19:23,2026-10-19 20:23,DG-02,8,Text
+PG-2026-0354,Street needs sweeping,English,Sanitation,Low,31,Vadavalli,West,11.033085,76.902516,Bus Stop,Health & Sanitation,Resolved,2026-10-20 09:40,2026-10-28 22:03,,1,Text
+PG-2026-0355,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,44,RS Puram,West,11.022349,76.937688,None,General Administration,Resolved,2026-10-20 13:50,2026-10-22 11:35,,1,Photo
+PG-2026-0356,Street needs sweeping,English,Sanitation,Low,8,Sundarapuram,South,10.943541,76.977842,None,Health & Sanitation,Resolved,2026-10-20 18:30,2026-10-26 04:03,,1,Text
+PG-2026-0357,Morning la irundhu current illa,Tanglish,Electricity,Medium,45,Podanur,South,10.975777,77.000057,Market,Electricity Dept,Resolved,2026-10-20 21:20,2026-10-24 23:42,,1,Text
+PG-2026-0358,"Live wire fallen on the road near the market, very dangerous",English,Electricity,High,77,Saravanampatti,North,11.073318,77.002336,Market,Electricity Dept,Resolved,2026-10-21 08:20,2026-10-21 13:22,,1,Text
+PG-2026-0359,"கொசுத் தொல்லை அதிகமாக உள்ளது, மருந்து அடிக்க வேண்டும்",Tamil,Others,Medium,49,Saravanampatti,North,11.074062,77.007351,None,General Administration,Resolved,2026-10-21 14:45,2026-10-26 05:58,,1,Voice
+PG-2026-0360,Public tap is dripping,English,Water,Low,32,Podanur,South,10.972123,76.978866,Hospital,Water Supply,Resolved,2026-10-21 19:40,2026-10-29 20:32,,1,Text
+PG-2026-0361,Pipe leak aagi thanni waste aagudhu,Tanglish,Water,Medium,51,Vadavalli,West,11.035032,76.890286,None,Water Supply,Resolved,2026-10-22 17:05,2026-10-27 07:35,,1,Text
+PG-2026-0362,Kuppai thotti full ah overflow aagudhu,Tanglish,Sanitation,Medium,48,Gandhipuram,Central,11.007941,76.963178,None,Health & Sanitation,Resolved,2026-10-22 18:00,2026-10-24 07:58,,1,Photo
+PG-2026-0363,Water pressure is low in the morning,English,Water,Low,21,Peelamedu,East,11.036869,77.017584,None,Water Supply,Resolved,2026-10-22 18:50,2026-10-27 13:37,,1,Voice
+PG-2026-0364,"3 naala kuppai edukkala, naarudhu",Tanglish,Sanitation,Medium,42,Kuniyamuthur,South,10.953929,76.962928,None,Health & Sanitation,Resolved,2026-10-23 09:45,2026-10-26 20:35,,1,Text
+PG-2026-0365,Saakadai overflow aagi veedu kulla thanni varudhu,Tanglish,Sanitation,High,78,Vadavalli,West,11.030233,76.889214,None,Health & Sanitation,Resolved,2026-10-23 12:45,2026-10-24 11:15,,1,Voice
+PG-2026-0366,Theru naai pasangala kadikka varudhu,Tanglish,Others,High,80,Saravanampatti,North,11.088308,76.997802,School,General Administration,Resolved,2026-10-23 13:20,2026-10-25 00:11,,1,Photo
+PG-2026-0367,மழைக்குப் பிறகு சாலை முழுவதும் சேதமடைந்துள்ளது,Tamil,Roads,Medium,56,Podanur,South,10.973429,76.982159,None,Roads & Engineering,Resolved,2026-10-23 17:40,2026-10-25 03:08,,1,Photo
+PG-2026-0368,"3 naala kuppai edukkala, naarudhu",Tanglish,Sanitation,Medium,45,Ganapathy,North,11.051935,76.970654,None,Health & Sanitation,Resolved,2026-10-24 16:00,2026-10-27 13:34,,1,Text
+PG-2026-0369,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,51,Sundarapuram,South,10.944295,76.97602,None,General Administration,Resolved,2026-10-24 19:05,2026-10-29 15:01,,1,Photo
+PG-2026-0370,Park bench broken,English,Others,Low,22,Vadavalli,West,11.014625,76.89526,Bus Stop,General Administration,Resolved,2026-10-25 10:05,2026-10-30 19:30,,1,Text
+PG-2026-0371,"Road damaged after rain, many small potholes",English,Roads,Medium,51,Peelamedu,East,11.032862,77.037533,School,Roads & Engineering,Resolved,2026-10-25 11:20,2026-10-30 09:51,,1,Text
+PG-2026-0372,Power cut for the last 6 hours in our street,English,Electricity,Medium,57,Sundarapuram,South,10.947647,76.969608,School,Electricity Dept,Resolved,2026-10-25 16:20,2026-10-28 15:55,,1,Text
+PG-2026-0373,குடிநீர் குழாய் உடைந்து தண்ணீர் வீணாகிறது,Tamil,Water,Medium,57,Saravanampatti,North,11.072209,76.990816,School,Water Supply,Resolved,2026-10-25 23:16,2026-10-27 03:09,DG-03,7,Voice
+PG-2026-0374,"Water pipe leaking near the school, water getting wasted",English,Water,Medium,68,Saravanampatti,North,11.072104,76.99065,School,Water Supply,Resolved,2026-10-26 06:44,2026-10-27 03:09,DG-03,7,Text
+PG-2026-0375,No drinking water supply for 3 days,English,Water,Medium,63,Saravanampatti,North,11.072645,76.990786,School,Water Supply,Resolved,2026-10-26 08:15,2026-10-27 03:09,DG-03,7,Voice
+PG-2026-0376,"Drain overflowing into houses near the school, mosquitoes and bad smell",English,Sanitation,High,93,Saravanampatti,North,11.077405,76.995452,School,Health & Sanitation,Resolved,2026-10-26 10:30,2026-10-27 17:24,,1,Text
+PG-2026-0377,"Water pipe leaking near the school, water getting wasted",English,Water,Medium,67,Saravanampatti,North,11.072807,76.990788,School,Water Supply,Resolved,2026-10-26 16:33,2026-10-27 03:09,DG-03,7,Text
+PG-2026-0378,"Water pipe leaking near the school, water getting wasted",English,Water,Medium,56,Saravanampatti,North,11.072425,76.990517,School,Water Supply,Resolved,2026-10-26 17:20,2026-10-27 03:09,DG-03,7,Photo
+PG-2026-0379,Footpath tiles konjam udanjirukku,Tanglish,Roads,Low,5,Sundarapuram,South,10.945794,76.97273,None,Roads & Engineering,Assigned,2026-10-26 20:10,,,1,Photo
+PG-2026-0380,"Water pipe leaking near the school, water getting wasted",English,Water,Medium,69,Saravanampatti,North,11.072147,76.990783,School,Water Supply,Resolved,2026-10-26 20:29,2026-10-27 03:09,DG-03,7,Voice
+PG-2026-0381,"Water pipe leaking near the school, water getting wasted",English,Water,Medium,66,Saravanampatti,North,11.072631,76.990767,School,Water Supply,Resolved,2026-10-26 21:14,2026-10-27 03:09,DG-03,7,Text
+PG-2026-0382,மூன்று நாட்களாக குடிநீர் வரவில்லை,Tamil,Water,Medium,44,Race Course,Central,10.997338,76.972817,None,Water Supply,Resolved,2026-10-26 22:15,2026-10-30 13:28,,1,Voice
+PG-2026-0383,"Water pipe leaking near the market, water getting wasted",English,Water,Medium,53,Peelamedu,East,11.03449,77.026643,Market,Water Supply,In Progress,2026-10-27 02:50,,DG-08,5,Text
+PG-2026-0384,No drinking water supply for 3 days,English,Water,Medium,54,Peelamedu,East,11.034622,77.026652,Market,Water Supply,In Progress,2026-10-27 06:10,,DG-08,5,Text
+PG-2026-0385,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,53,RS Puram,West,11.00852,76.938009,None,General Administration,Under Review,2026-10-27 06:40,,,1,Voice
+PG-2026-0386,Dry leaves piled near the park,English,Sanitation,Low,23,Saibaba Colony,North,11.016547,76.930739,None,Health & Sanitation,Resolved,2026-10-27 09:15,2026-10-31 14:43,,1,Text
+PG-2026-0387,"Sewage water mixing with drinking water, people falling sick",English,Water,High,84,Ukkadam,South,11.000932,76.953847,None,Water Supply,Resolved,2026-10-27 13:05,2026-10-28 17:17,,1,Text
+PG-2026-0388,"Water pipe leaking near the market, water getting wasted",English,Water,Medium,69,Peelamedu,East,11.034335,77.026807,Market,Water Supply,In Progress,2026-10-27 13:09,,DG-08,5,Text
+PG-2026-0389,"Big tree branch hanging over the road near the market, may fall anytime",English,Others,High,84,RS Puram,West,11.017914,76.949465,Market,General Administration,Resolved,2026-10-27 13:30,2026-10-28 06:26,,1,Text
+PG-2026-0390,"Dead animal lying on road near the hospital for two days, very bad smell",English,Sanitation,High,95,RS Puram,West,10.997098,76.955909,Hospital,Health & Sanitation,Resolved,2026-10-27 15:45,2026-10-28 10:17,,1,Text
+PG-2026-0391,"Water pipe leaking near the market, water getting wasted",English,Water,Medium,68,Peelamedu,East,11.034167,77.026341,Market,Water Supply,In Progress,2026-10-27 22:52,,DG-08,5,Photo
+PG-2026-0392,மூன்று நாட்களாக குடிநீர் வரவில்லை,Tamil,Water,Medium,48,Peelamedu,East,11.03424,77.026164,Market,Water Supply,In Progress,2026-10-28 02:10,,DG-08,5,Text
+PG-2026-0393,சாக்கடை நிரம்பி வீடுகளுக்குள் கழிவுநீர் வருகிறது,Tamil,Sanitation,High,72,Ukkadam,South,10.985043,76.966469,None,Health & Sanitation,Resolved,2026-10-28 07:20,2026-10-28 13:01,,1,Photo
+PG-2026-0394,"Large pothole on the road, difficult for vehicles",English,Roads,Medium,44,Gandhipuram,Central,11.025164,76.963617,None,Roads & Engineering,Resolved,2026-10-29 06:15,2026-10-31 18:58,,1,Text
+PG-2026-0395,Stray dogs attacking children near the market,English,Others,High,92,Gandhipuram,Central,11.024257,76.965961,Market,General Administration,Resolved,2026-10-29 06:30,2026-10-30 06:26,,1,Voice
+PG-2026-0396,"Water pipe leaking near the bus stop, water getting wasted",English,Water,Medium,65,Kuniyamuthur,South,10.960254,76.96193,Bus Stop,Water Supply,Resolved,2026-10-29 07:10,2026-11-02 11:16,,1,Text
+PG-2026-0397,காலையில் தண்ணீர் அழுத்தம் குறைவாக உள்ளது,Tamil,Water,Low,30,RS Puram,West,11.016555,76.936515,School,Water Supply,Resolved,2026-10-29 14:15,2026-11-04 15:10,,1,Voice
+PG-2026-0398,Loud music at night from a nearby hall,English,Others,Low,18,Vadavalli,West,11.018274,76.89597,None,General Administration,Resolved,2026-10-29 15:15,2026-11-08 06:08,,1,Photo
+PG-2026-0399,"Current wire road la vizhundhu kidakku, romba danger",Tanglish,Electricity,High,84,RS Puram,West,11.00258,76.938683,None,Electricity Dept,Resolved,2026-10-29 18:20,2026-10-30 02:08,,1,Text
+PG-2026-0400,Theru naai pasangala kadikka varudhu,Tanglish,Others,High,89,Saravanampatti,North,11.079081,76.998318,School,General Administration,Resolved,2026-10-29 19:30,2026-10-30 00:39,,1,Photo
+PG-2026-0401,Saakadai overflow aagi veedu kulla thanni varudhu,Tanglish,Sanitation,High,89,Town Hall,Central,10.990978,76.952245,School,Health & Sanitation,Resolved,2026-10-30 19:45,2026-10-31 05:00,,1,Voice
+PG-2026-0402,Footpath tiles konjam udanjirukku,Tanglish,Roads,Low,30,Ukkadam,South,10.98205,76.953982,Market,Roads & Engineering,Resolved,2026-10-30 20:30,2026-11-05 18:05,,1,Text
+PG-2026-0403,Power cut for the last 6 hours in our street,English,Electricity,Medium,55,Saibaba Colony,North,11.032508,76.926556,None,Electricity Dept,Resolved,2026-11-01 13:00,2026-11-04 18:09,,1,Text
+PG-2026-0404,"Mosquito problem increasing, fogging needed",English,Others,Medium,52,Town Hall,Central,10.987181,76.950844,None,General Administration,Resolved,2026-11-01 13:00,2026-11-05 23:01,,1,Text
+PG-2026-0405,Public tap is dripping,English,Water,Low,26,Ganapathy,North,11.053464,76.973907,None,Water Supply,Resolved,2026-11-02 08:40,2026-11-09 02:08,,1,Text
+PG-2026-0406,Mazhai ku apram road full ah damage aayiduchu,Tanglish,Roads,Medium,40,Podanur,South,10.977602,76.988179,None,Roads & Engineering,Resolved,2026-11-02 09:50,2026-11-07 07:42,,1,Voice
+PG-2026-0407,Pipe leak aagi thanni waste aagudhu,Tanglish,Water,Medium,62,Ganapathy,North,11.044221,76.974229,Market,Water Supply,Resolved,2026-11-02 11:45,2026-11-04 00:03,,1,Text
+PG-2026-0408,"Road la periya kuzhi irukku, bike accident aagudhu",Tanglish,Roads,High,75,Ramanathapuram,East,10.991545,76.99905,None,Roads & Engineering,Resolved,2026-11-02 13:20,2026-11-03 21:51,,1,Text
+PG-2026-0409,Garbage bin overflowing on the street,English,Sanitation,Medium,45,Podanur,South,10.964638,76.98327,Bus Stop,Health & Sanitation,Resolved,2026-11-02 18:05,2026-11-07 17:18,,1,Voice
+PG-2026-0410,"Dead animal lying on road near the hospital for two days, very bad smell",English,Sanitation,High,82,Town Hall,Central,10.989564,76.957157,Hospital,Health & Sanitation,Resolved,2026-11-02 22:50,2026-11-03 10:45,,1,Photo
+PG-2026-0411,Street konjam sweep pannanum,Tanglish,Sanitation,Low,15,Saibaba Colony,North,11.038654,76.952135,None,Health & Sanitation,Resolved,2026-11-03 12:00,2026-11-06 00:34,,1,Text
+PG-2026-0412,"Sewage water mixing with drinking water, people falling sick",English,Water,High,85,Sundarapuram,South,10.949245,76.97891,None,Water Supply,Resolved,2026-11-03 22:40,2026-11-04 19:53,,1,Text
+PG-2026-0413,தெருவை சுத்தம் செய்ய வேண்டும்,Tamil,Sanitation,Low,34,Podanur,South,10.958175,76.996885,Hospital,Health & Sanitation,Resolved,2026-11-03 22:45,2026-11-13 03:49,,1,Voice
+PG-2026-0414,காலை முதல் மின்சாரம் இல்லை,Tamil,Electricity,Medium,58,Race Course,Central,11.002355,76.963114,None,Electricity Dept,Resolved,2026-11-04 12:15,2026-11-05 14:23,,1,Voice
+PG-2026-0415,Power cut for the last 6 hours in our street,English,Electricity,Medium,43,Vadavalli,West,11.025882,76.911238,None,Electricity Dept,Resolved,2026-11-05 12:20,2026-11-08 19:17,,1,Voice
+PG-2026-0416,Street light is flickering sometimes,English,Electricity,Low,26,RS Puram,West,11.002729,76.944757,None,Electricity Dept,Resolved,2026-11-05 18:30,2026-11-09 10:02,,1,Text
+PG-2026-0417,Water pressure is low in the morning,English,Water,Low,26,Town Hall,Central,10.992003,76.972465,School,Water Supply,Resolved,2026-11-06 07:50,2026-11-13 05:52,,1,Text
+PG-2026-0418,Kuppai thotti full ah overflow aagudhu,Tanglish,Sanitation,Medium,57,Race Course,Central,11.010437,76.977667,None,Health & Sanitation,Under Review,2026-11-06 08:50,,,1,Text
+PG-2026-0419,Footpath tiles are slightly broken,English,Roads,Low,23,Vadavalli,West,11.021884,76.906466,None,Roads & Engineering,Resolved,2026-11-06 11:50,2026-11-10 14:44,,1,Text
+PG-2026-0420,3 naala kudi thanni varala,Tanglish,Water,Medium,42,Ganapathy,North,11.036562,76.980055,None,Water Supply,Resolved,2026-11-06 13:50,2026-11-08 11:31,,1,Voice
+PG-2026-0421,"Large pothole on the road, difficult for vehicles",English,Roads,Medium,48,Gandhipuram,Central,11.025859,76.955794,None,Roads & Engineering,Resolved,2026-11-07 09:45,2026-11-10 17:15,,1,Text
+PG-2026-0422,"Main pipe udanjiduchu, street full ah thanni",Tanglish,Water,High,78,Ukkadam,South,10.993694,76.964782,None,Water Supply,Resolved,2026-11-07 12:45,2026-11-08 18:23,,1,Text
+PG-2026-0423,"Dead animal lying on road near the bus stop for two days, very bad smell",English,Sanitation,High,92,Ganapathy,North,11.030428,76.967699,Bus Stop,Health & Sanitation,Resolved,2026-11-07 17:10,2026-11-07 23:37,,1,Photo
+PG-2026-0424,தெருவை சுத்தம் செய்ய வேண்டும்,Tamil,Sanitation,Low,15,RS Puram,West,11.002455,76.944829,Bus Stop,Health & Sanitation,Resolved,2026-11-08 13:30,2026-11-14 00:37,,1,Voice
+PG-2026-0425,Kaalai la thanni pressure kammiya irukku,Tanglish,Water,Low,26,Kuniyamuthur,South,10.969069,76.937496,None,Water Supply,Resolved,2026-11-09 07:00,2026-11-13 07:14,,1,Voice
+PG-2026-0426,"Mosquito problem increasing, fogging needed",English,Others,Medium,62,Ganapathy,North,11.041387,76.975791,None,General Administration,Resolved,2026-11-09 08:20,2026-11-11 01:40,,1,Text
+PG-2026-0427,"மூன்று நாட்களாக குப்பை அள்ளப்படவில்லை, துர்நாற்றம் வீசுகிறது",Tamil,Sanitation,Medium,61,Peelamedu,East,11.042507,77.032721,None,Health & Sanitation,Resolved,2026-11-09 10:10,2026-11-11 04:04,,1,Photo
+PG-2026-0428,"3 naala kuppai edukkala, naarudhu",Tanglish,Sanitation,Medium,60,Peelamedu,East,11.036669,77.033021,None,Health & Sanitation,Resolved,2026-11-10 10:20,2026-11-14 09:35,,1,Text
+PG-2026-0429,"Street light not working for one week, area is dark at night",English,Electricity,Medium,53,Peelamedu,East,11.036876,77.024284,None,Electricity Dept,Resolved,2026-11-10 10:45,2026-11-13 21:44,,1,Photo
+PG-2026-0430,Speed breaker paint has faded,English,Roads,Low,15,Podanur,South,10.973667,76.998673,Market,Roads & Engineering,Resolved,2026-11-10 11:15,2026-11-18 06:45,,1,Text
+PG-2026-0431,Street needs sweeping,English,Sanitation,Low,26,Gandhipuram,Central,11.029495,76.952885,None,Health & Sanitation,Resolved,2026-11-10 14:10,2026-11-13 18:32,,1,Voice
+PG-2026-0432,தெரு விளக்கு சில நேரம் மின்னுகிறது,Tamil,Electricity,Low,7,Kuniyamuthur,South,10.976793,76.946461,None,Electricity Dept,Resolved,2026-11-11 06:05,2026-11-20 00:09,,1,Voice
+PG-2026-0433,"Street light work aagala, night full ah iruttaa irukku",Tanglish,Electricity,Medium,53,Town Hall,Central,11.007563,76.949899,Bus Stop,Electricity Dept,Resolved,2026-11-11 09:45,2026-11-15 18:57,,1,Voice
+PG-2026-0434,3 naala kudi thanni varala,Tanglish,Water,Medium,52,Sundarapuram,South,10.943373,76.98237,None,Water Supply,Resolved,2026-11-11 22:20,2026-11-13 22:57,,1,Text
+PG-2026-0435,"Street light not working for one week, area is dark at night",English,Electricity,Medium,49,Saibaba Colony,North,11.037849,76.939517,None,Electricity Dept,Resolved,2026-11-12 09:40,2026-11-14 00:03,,1,Text
+PG-2026-0436,தெருவை சுத்தம் செய்ய வேண்டும்,Tamil,Sanitation,Low,25,Gandhipuram,Central,11.017111,76.970188,None,Health & Sanitation,Resolved,2026-11-12 15:20,2026-11-19 02:49,,1,Photo
+PG-2026-0437,"மூன்று நாட்களாக குப்பை அள்ளப்படவில்லை, துர்நாற்றம் வீசுகிறது",Tamil,Sanitation,Medium,40,RS Puram,West,11.017464,76.958112,None,Health & Sanitation,Resolved,2026-11-12 16:40,2026-11-14 12:03,,1,Text
+PG-2026-0438,"Road caved in near the hospital, vehicles cannot pass",English,Roads,High,85,Singanallur,East,11.00977,77.025117,Hospital,Roads & Engineering,Resolved,2026-11-12 18:10,2026-11-13 23:52,,1,Text
+PG-2026-0439,Posters pasted on public wall,English,Others,Low,5,Gandhipuram,Central,11.01964,76.97064,None,General Administration,Resolved,2026-11-12 20:05,2026-11-15 04:11,,1,Text
+PG-2026-0440,தெருவை சுத்தம் செய்ய வேண்டும்,Tamil,Sanitation,Low,22,Podanur,South,10.970767,76.989451,Hospital,Health & Sanitation,Resolved,2026-11-12 22:30,2026-11-22 02:37,,1,Photo
+PG-2026-0441,"Garbage not collected for 3 days, bad smell",English,Sanitation,Medium,51,Race Course,Central,11.012421,76.974398,None,Health & Sanitation,Resolved,2026-11-13 21:05,2026-11-18 11:32,,1,Voice
+PG-2026-0442,"பெரிய மரக்கிளை சாலையின் மேல் தொங்குகிறது, எந்த நேரமும் விழலாம்",Tamil,Others,High,80,Vadavalli,West,11.032737,76.891693,Bus Stop,General Administration,Resolved,2026-11-13 22:10,2026-11-15 06:30,,1,Text
+PG-2026-0443,"கொசுத் தொல்லை அதிகமாக உள்ளது, மருந்து அடிக்க வேண்டும்",Tamil,Others,Medium,43,Town Hall,Central,11.005525,76.960013,None,General Administration,Resolved,2026-11-13 22:20,2026-11-17 05:08,,1,Voice
+PG-2026-0444,"குடிநீரில் கழிவுநீர் கலந்து வருகிறது, மக்கள் உடல்நலம் பாதிக்கப்படுகிறது",Tamil,Water,High,80,Ramanathapuram,East,11.007322,77.00089,None,Water Supply,In Progress,2026-11-14 09:15,,,1,Voice
+PG-2026-0445,Park bench broken,English,Others,Low,15,Sundarapuram,South,10.959209,76.968871,None,General Administration,Resolved,2026-11-14 18:45,2026-11-17 12:04,,1,Text
+PG-2026-0446,"மின் கம்பி சாலையில் அறுந்து கிடக்கிறது, மிகவும் ஆபத்தானது",Tamil,Electricity,High,83,Gandhipuram,Central,11.028754,76.953655,Bus Stop,Electricity Dept,Resolved,2026-11-14 18:45,2026-11-15 17:26,,1,Photo
+PG-2026-0447,தெரு விளக்கு ஒரு வாரமாக எரியவில்லை,Tamil,Electricity,Medium,46,Singanallur,East,10.997546,77.031876,None,Electricity Dept,Resolved,2026-11-15 10:30,2026-11-17 07:25,,1,Photo
+PG-2026-0448,"Mosquito problem increasing, fogging needed",English,Others,Medium,62,RS Puram,West,11.007203,76.944275,Bus Stop,General Administration,Resolved,2026-11-15 10:40,2026-11-18 04:51,,1,Text
+PG-2026-0449,"Street light not working for one week, area is dark at night",English,Electricity,Medium,43,Singanallur,East,11.009233,77.026754,None,Electricity Dept,Resolved,2026-11-15 16:40,2026-11-18 19:52,,1,Text
+PG-2026-0450,சாக்கடை நிரம்பி வீடுகளுக்குள் கழிவுநீர் வருகிறது,Tamil,Sanitation,High,84,Ukkadam,South,10.989231,76.967667,School,Health & Sanitation,In Progress,2026-11-16 08:10,,,1,Voice
+PG-2026-0451,"Road damaged after rain, many small potholes",English,Roads,Medium,63,Podanur,South,10.955434,76.977522,Market,Roads & Engineering,Under Review,2026-11-16 10:45,,,1,Text
+PG-2026-0452,Electric meter box cover is broken,English,Electricity,Low,26,Peelamedu,East,11.042084,77.029949,None,Electricity Dept,Under Review,2026-11-16 12:15,,,1,Text
+PG-2026-0453,Kuppai thotti full ah overflow aagudhu,Tanglish,Sanitation,Medium,66,Ramanathapuram,East,10.994867,77.002249,Bus Stop,Health & Sanitation,Resolved,2026-11-16 14:00,2026-11-19 19:03,,1,Text
+PG-2026-0454,Road la neraya chinna kuzhi irukku,Tanglish,Roads,Medium,55,Vadavalli,West,11.010961,76.912754,Hospital,Roads & Engineering,Resolved,2026-11-16 18:05,2026-11-21 00:03,,1,Photo
+PG-2026-0455,Footpath tiles konjam udanjirukku,Tanglish,Roads,Low,13,Podanur,South,10.976884,76.981332,None,Roads & Engineering,Assigned,2026-11-17 10:15,,,1,Text
+PG-2026-0456,Electric meter box cover is broken,English,Electricity,Low,10,Gandhipuram,Central,11.005652,76.953753,None,Electricity Dept,Assigned,2026-11-18 08:15,,,1,Photo
+PG-2026-0457,Park la bench udanjirukku,Tanglish,Others,Low,18,Saibaba Colony,North,11.014505,76.931965,None,General Administration,In Progress,2026-11-19 09:10,,,1,Voice
+PG-2026-0458,No drinking water supply for 3 days,English,Water,Medium,59,Vadavalli,West,11.015795,76.895637,Bus Stop,Water Supply,Resolved,2026-11-19 12:40,2026-11-21 14:58,,1,Text
+PG-2026-0459,நடைபாதை ஓடுகள் சற்று உடைந்துள்ளன,Tamil,Roads,Low,8,Vadavalli,West,11.024259,76.890483,None,Roads & Engineering,In Progress,2026-11-19 15:40,,,1,Voice
+PG-2026-0460,3 naala kudi thanni varala,Tanglish,Water,Medium,51,Singanallur,East,11.011728,77.020054,None,Water Supply,Resolved,2026-11-19 19:30,2026-11-23 14:33,,1,Text
+PG-2026-0461,சாக்கடை நிரம்பி வீடுகளுக்குள் கழிவுநீர் வருகிறது,Tamil,Sanitation,High,82,Kuniyamuthur,South,10.976824,76.937566,None,Health & Sanitation,Resolved,2026-11-20 07:20,2026-11-21 10:40,,1,Voice
+PG-2026-0462,நடைபாதை ஓடுகள் சற்று உடைந்துள்ளன,Tamil,Roads,Low,29,RS Puram,West,11.013566,76.946532,Market,Roads & Engineering,Resolved,2026-11-20 13:00,2026-11-22 18:15,,1,Text
+PG-2026-0463,3 naala kudi thanni varala,Tanglish,Water,Medium,46,Ukkadam,South,10.97605,76.957264,None,Water Supply,Under Review,2026-11-20 20:30,,,1,Voice
+PG-2026-0464,"Road damaged after rain, many small potholes",English,Roads,Medium,45,Saravanampatti,North,11.076869,77.010094,None,Roads & Engineering,Resolved,2026-11-20 22:40,2026-11-23 04:47,,1,Text
+PG-2026-0465,Power cut for the last 6 hours in our street,English,Electricity,Medium,44,Vadavalli,West,11.026207,76.913645,None,Electricity Dept,In Progress,2026-11-21 07:00,,,1,Photo
+PG-2026-0466,"3 naala kuppai edukkala, naarudhu",Tanglish,Sanitation,Medium,55,Kuniyamuthur,South,10.966258,76.941461,None,Health & Sanitation,Assigned,2026-11-21 07:50,,,1,Photo
+PG-2026-0467,"Periya maram kilai road mela thongudhu, eppo venaalum vizhum",Tanglish,Others,High,82,Ramanathapuram,East,11.007466,77.000976,None,General Administration,Resolved,2026-11-21 10:15,2026-11-21 18:31,,1,Voice
+PG-2026-0468,Footpath tiles are slightly broken,English,Roads,Low,18,Vadavalli,West,11.018819,76.906659,School,Roads & Engineering,Resolved,2026-11-21 11:50,2026-11-25 01:58,,1,Text
+PG-2026-0469,"Mosquito problem increasing, fogging needed",English,Others,Medium,40,Podanur,South,10.970554,76.996372,None,General Administration,In Progress,2026-11-22 09:15,,,1,Photo
+PG-2026-0470,"3 naala kuppai edukkala, naarudhu",Tanglish,Sanitation,Medium,42,Vadavalli,West,11.015943,76.914541,None,Health & Sanitation,In Progress,2026-11-22 11:50,,,1,Photo
+PG-2026-0471,Electric pole leaning and sparking near the school,English,Electricity,High,92,Saibaba Colony,North,11.034997,76.937013,School,Electricity Dept,Under Review,2026-11-23 06:40,,,1,Text
+PG-2026-0472,Mazhai ku apram road full ah damage aayiduchu,Tanglish,Roads,Medium,51,Kuniyamuthur,South,10.960772,76.939746,None,Roads & Engineering,Resolved,2026-11-23 10:45,2026-11-26 20:23,,1,Text
+PG-2026-0473,Electric meter box cover is broken,English,Electricity,Low,25,Ganapathy,North,11.037319,76.980179,Market,Electricity Dept,Resolved,2026-11-23 19:50,2026-11-30 08:44,,1,Text
+PG-2026-0474,குடிநீர் குழாய் உடைந்து தண்ணீர் வீணாகிறது,Tamil,Water,Medium,69,Ukkadam,South,10.995908,76.952269,School,Water Supply,Resolved,2026-11-24 08:50,2026-11-29 01:09,,1,Voice
+PG-2026-0475,Street konjam sweep pannanum,Tanglish,Sanitation,Low,13,Kuniyamuthur,South,10.972598,76.94375,None,Health & Sanitation,Resolved,2026-11-25 06:30,2026-11-29 01:36,,1,Text
+PG-2026-0476,மூன்று நாட்களாக குடிநீர் வரவில்லை,Tamil,Water,Medium,46,Ganapathy,North,11.049525,76.987792,None,Water Supply,Resolved,2026-11-25 07:00,2026-11-28 06:26,,1,Voice
+PG-2026-0477,பூங்காவில் இருக்கை உடைந்துள்ளது,Tamil,Others,Low,30,Gandhipuram,Central,11.003879,76.968141,Bus Stop,General Administration,Assigned,2026-11-25 09:50,,,1,Text
+PG-2026-0478,Stray dogs roaming in large numbers,English,Others,Medium,56,Town Hall,Central,10.99144,76.972753,Hospital,General Administration,Under Review,2026-11-25 12:50,,,1,Text
+PG-2026-0479,"Big tree branch hanging over the road near the bus stop, may fall anytime",English,Others,High,90,Race Course,Central,10.999668,76.961711,Bus Stop,General Administration,Resolved,2026-11-25 21:20,2026-11-26 15:45,,1,Text
+PG-2026-0480,"மூன்று நாட்களாக குப்பை அள்ளப்படவில்லை, துர்நாற்றம் வீசுகிறது",Tamil,Sanitation,Medium,56,Podanur,South,10.961257,76.982547,Bus Stop,Health & Sanitation,In Progress,2026-11-26 10:15,,,1,Voice
+PG-2026-0481,தெரு விளக்கு சில நேரம் மின்னுகிறது,Tamil,Electricity,Low,34,Peelamedu,East,11.020872,77.033955,School,Electricity Dept,In Progress,2026-11-26 11:45,,,1,Voice
+PG-2026-0482,"Current wire road la vizhundhu kidakku, romba danger",Tanglish,Electricity,High,78,Vadavalli,West,11.020925,76.914645,None,Electricity Dept,Resolved,2026-11-26 22:02,2026-11-27 04:22,DG-06,6,Text
+PG-2026-0483,"மின்மாற்றியில் தீப்பொறி வருகிறது, உடனே சரி செய்யவும்",Tamil,Electricity,High,84,Vadavalli,West,11.020754,76.91474,None,Electricity Dept,Resolved,2026-11-27 00:58,2026-11-27 04:22,DG-06,6,Voice
+PG-2026-0484,"EB pole la spark varudhu, yaaravadhu touch panna problem aagum",Tanglish,Electricity,High,88,Vadavalli,West,11.021094,76.914148,None,Electricity Dept,Resolved,2026-11-27 02:27,2026-11-27 04:22,DG-06,6,Photo
+PG-2026-0485,"Live wire fallen on the road near the hospital, very dangerous",English,Electricity,High,86,Vadavalli,West,11.021277,76.914416,Hospital,Electricity Dept,Resolved,2026-11-27 08:26,2026-11-27 09:26,DG-06,6,Text
+PG-2026-0486,"Current wire road la vizhundhu kidakku, romba danger",Tanglish,Electricity,High,93,Vadavalli,West,11.020854,76.914428,None,Electricity Dept,Resolved,2026-11-27 14:54,2026-11-27 15:54,DG-06,6,Voice
+PG-2026-0487,பூங்காவில் இருக்கை உடைந்துள்ளது,Tamil,Others,Low,16,Saibaba Colony,North,11.038134,76.951533,None,General Administration,Resolved,2026-11-27 15:00,2026-12-02 01:04,,1,Text
+PG-2026-0488,"Current wire road la vizhundhu kidakku, romba danger",Tanglish,Electricity,High,78,Vadavalli,West,11.02056,76.914428,None,Electricity Dept,Resolved,2026-11-27 18:46,2026-11-27 19:46,DG-06,6,Voice
+PG-2026-0489,மழைக்குப் பிறகு சாலை முழுவதும் சேதமடைந்துள்ளது,Tamil,Roads,Medium,54,Sundarapuram,South,10.952216,76.974875,Market,Roads & Engineering,Resolved,2026-11-28 15:00,2026-11-30 15:59,,1,Photo
+PG-2026-0490,Electric meter box cover is broken,English,Electricity,Low,21,Gandhipuram,Central,11.009584,76.961649,None,Electricity Dept,Resolved,2026-11-29 06:30,2026-12-02 07:49,,1,Text
+PG-2026-0491,குடிநீர் குழாய் உடைந்து தண்ணீர் வீணாகிறது,Tamil,Water,Medium,44,Singanallur,East,11.008574,77.025812,None,Water Supply,Resolved,2026-11-29 06:50,2026-12-01 07:49,,1,Voice
+PG-2026-0492,காலை முதல் மின்சாரம் இல்லை,Tamil,Electricity,Medium,55,Race Course,Central,10.988245,76.963496,Bus Stop,Electricity Dept,Submitted,2026-11-29 07:10,,,1,Photo
+PG-2026-0493,"Street light not working for one week, area is dark at night",English,Electricity,Medium,48,Podanur,South,10.976926,76.977211,None,Electricity Dept,In Progress,2026-11-29 15:15,,,1,Text
+PG-2026-0494,"Main water pipe burst near the school, water flooding the street",English,Water,High,95,Ganapathy,North,11.047555,76.987723,School,Water Supply,Resolved,2026-11-29 17:40,2026-11-30 11:36,,1,Voice
+PG-2026-0495,"பெரிய மரக்கிளை சாலையின் மேல் தொங்குகிறது, எந்த நேரமும் விழலாம்",Tamil,Others,High,81,Ganapathy,North,11.052901,76.992806,School,General Administration,In Progress,2026-11-30 07:15,,,1,Text
+PG-2026-0496,தெரு விளக்கு சில நேரம் மின்னுகிறது,Tamil,Electricity,Low,14,Saibaba Colony,North,11.03024,76.93369,Market,Electricity Dept,Submitted,2026-11-30 07:15,,,1,Voice
+PG-2026-0497,"Kosu thollai jaasthi, fogging pannunga",Tanglish,Others,Medium,41,Ganapathy,North,11.031149,76.984692,None,General Administration,In Progress,2026-11-30 08:10,,,1,Text
+PG-2026-0498,"Street light work aagala, night full ah iruttaa irukku",Tanglish,Electricity,Medium,43,Podanur,South,10.978009,76.989175,None,Electricity Dept,Assigned,2026-11-30 12:30,,,1,Voice
+PG-2026-0499,Garbage bin overflowing on the street,English,Sanitation,Medium,42,Singanallur,East,11.01332,77.026824,None,Health & Sanitation,Submitted,2026-11-30 18:40,,,1,Text
+PG-2026-0500,சாக்கடை நிரம்பி வீடுகளுக்குள் கழிவுநீர் வருகிறது,Tamil,Sanitation,High,78,Ganapathy,North,11.049867,76.987522,None,Health & Sanitation,In Progress,2026-11-30 21:20,,,1,Voice

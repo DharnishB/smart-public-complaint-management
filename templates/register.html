@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ t('create_account') }}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/common.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/citizen.css') }}">
+</head>
+<body>
+<div class="auth">
+  <form class="card" method="post">
+    {% include '_lang.html' %}
+    <div class="logo"><svg width="32" height="32" viewBox="0 0 30 30"><rect width="30" height="30" rx="8" fill="var(--ac)"/><path d="M8 18l5-9 4 7 2-3 3 5z" fill="#fff"/></svg>
+      <span>{{ t('brand') }}<small>{{ t('portal_citizen') }}</small></span></div>
+    <h1>{{ t('create_account') }}</h1>
+    <label for="name">{{ t('full_name') }}</label>
+    <input type="text" id="name" name="name" autocomplete="name" required value="{{ form.get('name', '') }}">
+    <label for="email">{{ t('email') }}</label>
+    <input type="email" id="email" name="email" autocomplete="email" required value="{{ form.get('email', '') }}">
+    <label for="phone">{{ t('phone_opt') }}</label>
+    <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" maxlength="10" value="{{ form.get('phone', '') }}">
+    <div class="row">
+      <div><label for="password">{{ t('password') }}</label><input type="password" id="password" name="password" autocomplete="new-password" minlength="6" required></div>
+      <div><label for="password2">{{ t('confirm') }}</label><input type="password" id="password2" name="password2" autocomplete="new-password" minlength="6" required></div>
+    </div>
+    {% if error %}<div class="err">{{ error }}</div>{% endif %}
+    <button type="submit">{{ t('create_account') }}</button>
+    <div class="links"><a href="{{ url_for('citizen_login') }}">{{ t('already') }}</a></div>
+  </form>
+</div>
+</body>
+</html>

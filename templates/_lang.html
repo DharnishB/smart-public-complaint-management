@@ -1,0 +1,9 @@
+<div class="langs" role="group" aria-label="{{ t('language') }}">
+  {% for code, label in lang_labels.items() %}<button type="button" data-lang="{{ code }}" lang="{{ code }}" aria-pressed="{{ 'true' if code == lang else 'false' }}">{{ label }}</button>{% endfor %}
+</div>
+<script>
+document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => {
+  document.cookie = 'lang=' + b.dataset.lang + ';path=/;max-age=31536000;samesite=lax';
+  location.reload();
+}));
+</script>

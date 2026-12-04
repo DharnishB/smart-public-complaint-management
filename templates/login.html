@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ t('citizen_login') if role == 'citizen' else t('admin_login') }}</title>
+{% if role == 'citizen' %}<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+{% endif %}<link rel="stylesheet" href="{{ url_for('static', filename='css/common.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/' + role + '.css') }}">
+</head>
+<body>
+<div class="auth">
+  <form class="card" method="post">
+    {% include '_lang.html' %}
+    <div class="logo"><svg width="32" height="32" viewBox="0 0 30 30"><rect width="30" height="30" rx="8" fill="var(--ac)"/><path d="M8 18l5-9 4 7 2-3 3 5z" fill="#fff"/></svg>
+      <span>{{ t('brand') if role == 'citizen' else 'PublicGrievance' }}<small>{{ t('portal_citizen') if role == 'citizen' else t('admin_console') }}</small></span></div>
+    <h1>{{ t('citizen_login') if role == 'citizen' else t('admin_login') }}</h1>
+    <label for="identifier">{{ t('login_ident') }}</label>
+    <input type="text" id="identifier" name="identifier" autocomplete="username" required value="{{ request.form.get('identifier', '') }}">
+    <label for="password">{{ t('password') }}</label>
+    <input type="password" id="password" name="password" autocomplete="current-password" required>
+    {% if error %}<div class="err">{{ error }}</div>{% endif %}
+    <button type="submit">{{ t('login_btn') }}</button>
+    <div class="links">
+      {% if role == 'citizen' %}<a href="{{ url_for('citizen_register') }}">{{ t('link_create') }}</a><a href="{{ url_for('admin_login') }}">{{ t('link_official') }}</a>
+      {% else %}<a href="{{ url_for('citizen_login') }}">{{ t('citizen_login') }}</a><a href="{{ url_for('index') }}">{{ t('link_home') }}</a>{% endif %}
+    </div>
+    <div class="demo">{{ t('demo_account') }}: {% if role == 'citizen' %}citizen@demo.local / citizen123{% else %}admin@ccmc.local / admin123{% endif %}</div>
+  </form>
+</div>
+</body>
+</html>

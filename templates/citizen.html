@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ t('portal_citizen') }}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/common.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/citizen.css') }}">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script>window.I18N = {{ i18n_js|tojson }}; window.LANG = {{ lang|tojson }};</script>
+</head>
+<body>
+<header><div class="hb2">
+  <div class="logo"><svg width="32" height="32" viewBox="0 0 30 30"><rect width="30" height="30" rx="8" fill="#fff"/><path d="M8 18l5-9 4 7 2-3 3 5z" fill="#1D4ED8"/></svg><span>{{ t('brand') }}<small>{{ t('portal_citizen') }} · {{ t('tagline') }}</small></span></div>
+  <nav><a href="#file" id="n-file">{{ t('nav_file') }}</a><a href="#mine" id="n-mine">{{ t('nav_mine') }}</a><a href="#track" id="n-track">{{ t('nav_track') }}</a></nav>
+  {% include '_lang.html' %}
+  <div class="who">{{ user['name'] }} · <a href="{{ url_for('logout') }}">{{ t('logout') }}</a></div>
+</div></header>
+<main>
+<section id="v-file" hidden>
+  <div class="hero"><h1>{{ t('file_title') }}</h1><p class="sub">{{ t('file_sub') }}</p></div>
+  <div class="file-grid">
+    <form class="pan" id="f">
+      <div class="sec">
+        <h2><i>1</i><label for="txt" style="margin:0;font-size:17px">{{ t('q_problem') }}</label></h2>
+        <div class="describe"><textarea id="txt" placeholder="{{ t('ph_problem') }}"></textarea></div>
+        <div class="mic-row">
+          <button type="button" id="mic" data-stt="{{ 'elevenlabs' if stt else 'browser' }}">{{ t('speak') }}</button>
+          {% if stt %}<input type="hidden" id="vlang" value="auto">{% else %}<select id="vlang" aria-label="{{ t('language') }}" style="width:auto"><option value="ta" {{ 'selected' if lang == 'ta' }}>தமிழ்</option><option value="hi" {{ 'selected' if lang == 'hi' }}>हिन्दी</option><option value="en" {{ 'selected' if lang == 'en' }}>English</option></select>{% endif %}
+          <span class="note" id="micnote">{% if stt %}{{ t('mic_hint') }}{% endif %}</span>
+        </div>
+      </div>
+      <div class="sec">
+        <h2><i>2</i>{{ t('where') }}</h2>
+        <label for="street" style="margin-top:0">{{ t('street_label') }}</label>
+        <input type="text" id="street" maxlength="150" required placeholder="{{ t('ph_street') }}">
+        <div class="row">
+          <div><label for="area">{{ t('area') }}</label><select id="area">{% for a, v in areas.items() %}<option value="{{ a }}" data-zone="{{ v[0] }}" data-lat="{{ v[1] }}" data-lon="{{ v[2] }}">{{ a }}</option>{% endfor %}</select></div>
+          <div><label for="place">{{ t('close_to') }}</label><select id="place">{% for p in ['None', 'School', 'Hospital', 'Bus Stop', 'Market'] %}<option value="{{ p }}">{{ t('place.' + p) }}</option>{% endfor %}</select></div>
+        </div>
+        <p class="zone" id="zonenote"></p>
+        <div class="gps-row">
+          <button type="button" class="alt" id="gpsbtn">{{ t('gps_btn') }}</button>
+          <button type="button" class="alt" id="gpsclear" hidden>{{ t('gps_remove') }}</button>
+        </div>
+        <p class="note" id="gpsnote">{{ t('gps_skip') }}</p>
+        <div id="gpsmap" class="gmap" hidden></div>
+      </div>
+      <div class="sec" style="border-bottom:0;margin-bottom:8px">
+        <h2><i>3</i>{{ t('photo_label') }}</h2>
+        <label class="drop">
+          <input type="file" id="photo" accept="image/*" aria-label="{{ t('photo_label') }}">
+          <img id="pv" alt="" hidden>
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+          <span class="drop-text">{{ t('add_photo') }}</span>
+        </label>
+        <p class="note">{{ t('photo_hint') }}</p>
+      </div>
+      <button type="submit" class="submit">{{ t('submit') }}</button>
+      <div id="done"></div>
+    </form>
+    <aside class="pan verdict" id="slip" aria-live="polite"></aside>
+  </div>
+</section>
+<section id="v-mine" hidden>
+  <div class="top"><div><h1>{{ t('mine_title') }}</h1><p class="sub">{{ t('mine_sub') }}</p></div></div>
+  <div class="g2" style="align-items:start">
+    <div class="pan"><ul class="mine" id="mylist"></ul></div>
+    <div class="pan"><ul class="ticks"><li>{{ t('tick1') }}</li><li>{{ t('tick2') }}</li><li>{{ t('tick3') }}</li><li>{{ t('tick4') }}</li></ul>
+      <div class="tools"><button type="button" id="gofile">{{ t('new_complaint') }}</button></div></div>
+  </div>
+</section>
+<section id="v-track" hidden>
+  <div class="top"><div><h1>{{ t('track_title') }}</h1><p class="sub">{{ t('track_sub') }}</p></div>
+    <form id="tf" class="tools" style="margin:0"><input type="text" id="tid" aria-label="{{ t('complaint_no', id='') }}" placeholder="PG-2026-0412" style="width:200px"><button>{{ t('nav_track') }}</button></form></div>
+  <div id="tout"></div>
+</section>
+</main>
+<script src="{{ url_for('static', filename='js/common.js') }}"></script>
+<script src="{{ url_for('static', filename='js/citizen.js') }}"></script>
+</body>
+</html>
